@@ -1,6 +1,6 @@
 {
   "source": "https://sp3.czerwionka-leszczyny.pl/szkola/plan_lekcji/lista.html",
-  "updated_at": "2026-11-30T17:42:02.625517+00:00",
+  "updated_at": "2026-12-02T00:40:15.283020+00:00",
   "classes": [
     {
       "name": "8a",
@@ -566,8 +566,8 @@
             },
             {
               "subject": "zaj. wych.",
-              "teacher": "Pl",
-              "room": "30g",
+              "teacher": "MO",
+              "room": "ZT",
               "group": ""
             },
             {
@@ -680,9 +680,9 @@
               "group": ""
             },
             {
-              "subject": "e_dla_bezp",
-              "teacher": "AK",
-              "room": "24g",
+              "subject": "",
+              "teacher": "",
+              "room": "",
               "group": ""
             },
             {
@@ -824,9 +824,9 @@
               "group": ""
             },
             {
-              "subject": "wf",
-              "teacher": "Gk",
-              "room": "sg2",
+              "subject": "e_dla_bezp",
+              "teacher": "AK",
+              "room": "28g",
               "group": ""
             },
             {
@@ -860,9 +860,9 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
-              "room": "",
+              "subject": "wf",
+              "teacher": "Gk",
+              "room": "sg1",
               "group": ""
             },
             {
@@ -1005,9 +1005,9 @@
           "time": "8:00- 8:45",
           "days": [
             {
-              "subject": "e_zdrowotna",
-              "teacher": "MY",
-              "room": "23g",
+              "subject": "geografia",
+              "teacher": "BH",
+              "room": "25g",
               "group": ""
             },
             {
@@ -1245,9 +1245,45 @@
               "group": ""
             },
             {
-              "subject": "geografia",
-              "teacher": "BH",
-              "room": "25g",
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            }
+          ]
+        },
+        {
+          "lesson_nr": "8",
+          "time": "14:40-15:25",
+          "days": [
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "e_zdrowotna",
+              "teacher": "MY",
+              "room": "23g",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
               "group": ""
             }
           ]
@@ -2005,8 +2041,8 @@
             },
             {
               "subject": "technika",
-              "teacher": "Pl",
-              "room": "12g",
+              "teacher": "",
+              "room": "ZT",
               "group": ""
             },
             {
@@ -2342,8 +2378,8 @@
             },
             {
               "subject": "technika",
-              "teacher": "Pl",
-              "room": "12g",
+              "teacher": "",
+              "room": "ZT",
               "group": ""
             },
             {
@@ -2601,8 +2637,8 @@
             },
             {
               "subject": "technika",
-              "teacher": "Pl",
-              "room": "12g",
+              "teacher": "",
+              "room": "ZT",
               "group": ""
             },
             {
@@ -2739,15 +2775,15 @@
           "time": "8:00- 8:45",
           "days": [
             {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "j.angielski",
+              "subject": "j.angielski-2/2",
               "teacher": "Pn",
-              "room": "13g",
+              "room": "12g",
+              "group": ""
+            },
+            {
+              "subject": "j.angielski-1/2",
+              "teacher": "Pn",
+              "room": "12g",
               "group": ""
             },
             {
@@ -2757,9 +2793,9 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
-              "room": "",
+              "subject": "j.angielski-1/2",
+              "teacher": "Pn",
+              "room": "11g",
               "group": ""
             },
             {
@@ -2787,7 +2823,7 @@
               "group": ""
             },
             {
-              "subject": "j.angielski",
+              "subject": "j.angielski-2/2",
               "teacher": "Pn",
               "room": "12g",
               "group": ""
@@ -2799,8 +2835,8 @@
               "group": ""
             },
             {
-              "subject": "j.angielski",
-              "teacher": "Pn",
+              "subject": "technika",
+              "teacher": "",
               "room": "15g",
               "group": ""
             }
@@ -2823,15 +2859,15 @@
               "group": ""
             },
             {
-              "subject": "matematyka",
-              "teacher": "KI",
-              "room": "13g",
+              "subject": "j.angielski-1/2",
+              "teacher": "Pn",
+              "room": "28",
               "group": ""
             },
             {
-              "subject": "j.polski",
-              "teacher": "Da",
-              "room": "27g",
+              "subject": "informatyka-1/2",
+              "teacher": "Ha",
+              "room": "6g",
               "group": ""
             },
             {
@@ -2853,13 +2889,13 @@
               "group": ""
             },
             {
-              "subject": "wf",
-              "teacher": "Gk",
-              "room": "sg2",
+              "subject": "j.polski",
+              "teacher": "Da",
+              "room": "27g",
               "group": ""
             },
             {
-              "subject": "zaj. wych.",
+              "subject": "j.polski",
               "teacher": "Da",
               "room": "27g",
               "group": ""
@@ -2889,15 +2925,15 @@
               "group": ""
             },
             {
-              "subject": "technika",
-              "teacher": "Pl",
-              "room": "12g",
+              "subject": "wf",
+              "teacher": "Gk",
+              "room": "sg2",
               "group": ""
             },
             {
-              "subject": "informatyka",
-              "teacher": "Ha",
-              "room": "6g",
+              "subject": "matematyka",
+              "teacher": "KI",
+              "room": "13g",
               "group": ""
             },
             {
@@ -2931,7 +2967,7 @@
               "group": ""
             },
             {
-              "subject": "j.polski",
+              "subject": "zaj. wych.",
               "teacher": "Da",
               "room": "27g",
               "group": ""
@@ -3058,9 +3094,9 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
-              "room": "",
+              "subject": "historia",
+              "teacher": "KA",
+              "room": "17g",
               "group": ""
             }
           ]
@@ -3070,9 +3106,9 @@
           "time": "8:55- 9:40",
           "days": [
             {
-              "subject": "technika",
-              "teacher": "Pl",
-              "room": "12g",
+              "subject": "",
+              "teacher": "",
+              "room": "",
               "group": ""
             },
             {
@@ -3094,9 +3130,9 @@
               "group": ""
             },
             {
-              "subject": "j.angielski",
-              "teacher": "DK",
-              "room": "14g",
+              "subject": "wf",
+              "teacher": "AK",
+              "room": "sg1",
               "group": ""
             }
           ]
@@ -3112,9 +3148,9 @@
               "group": ""
             },
             {
-              "subject": "historia",
-              "teacher": "KA",
-              "room": "17g",
+              "subject": "j.angielski",
+              "teacher": "DK",
+              "room": "14g",
               "group": ""
             },
             {
@@ -3184,9 +3220,9 @@
               "group": ""
             },
             {
-              "subject": "wf",
-              "teacher": "AK",
-              "room": "sg1",
+              "subject": "technika",
+              "teacher": "",
+              "room": "ZT",
               "group": ""
             },
             {
@@ -3408,8 +3444,8 @@
             },
             {
               "subject": "technika",
-              "teacher": "Pl",
-              "room": "12g",
+              "teacher": "",
+              "room": "4",
               "group": ""
             },
             {
@@ -3613,7 +3649,7 @@
             },
             {
               "subject": "przyroda",
-              "teacher": "Pl",
+              "teacher": "",
               "room": "ZT",
               "group": ""
             }
@@ -3649,7 +3685,7 @@
             },
             {
               "subject": "przyroda",
-              "teacher": "Pl",
+              "teacher": "",
               "room": "ZT",
               "group": ""
             }
@@ -3751,7 +3787,7 @@
             },
             {
               "subject": "przyroda",
-              "teacher": "Pl",
+              "teacher": "",
               "room": "ZT",
               "group": ""
             },
@@ -3788,7 +3824,7 @@
             {
               "subject": "j.angielski",
               "teacher": "KE",
-              "room": "28",
+              "room": "27",
               "group": ""
             },
             {
@@ -3853,9 +3889,9 @@
               "group": ""
             },
             {
-              "subject": "j.polski",
-              "teacher": "Bk",
-              "room": "26",
+              "subject": "informatyka",
+              "teacher": "Ha",
+              "room": "23",
               "group": ""
             },
             {
@@ -3865,9 +3901,9 @@
               "group": ""
             },
             {
-              "subject": "j.angielski",
-              "teacher": "Pn",
-              "room": "28",
+              "subject": "wf",
+              "teacher": "Sa",
+              "room": "s3",
               "group": ""
             },
             {
@@ -3901,9 +3937,9 @@
               "group": ""
             },
             {
-              "subject": "zaj. wych.",
-              "teacher": "Pn",
-              "room": "28",
+              "subject": "przyroda",
+              "teacher": "",
+              "room": "ZT",
               "group": ""
             },
             {
@@ -3921,7 +3957,7 @@
             {
               "subject": "wf",
               "teacher": "Sa",
-              "room": "s2",
+              "room": "s1",
               "group": ""
             },
             {
@@ -3938,7 +3974,7 @@
             },
             {
               "subject": "przyroda",
-              "teacher": "Pl",
+              "teacher": "",
               "room": "ZT",
               "group": ""
             },
@@ -3955,9 +3991,9 @@
           "time": "10:45-11:30",
           "days": [
             {
-              "subject": "przyroda",
-              "teacher": "Pl",
-              "room": "ZT",
+              "subject": "j.angielski",
+              "teacher": "Pn",
+              "room": "28",
               "group": ""
             },
             {
@@ -3973,9 +4009,9 @@
               "group": ""
             },
             {
-              "subject": "przyroda",
-              "teacher": "Pl",
-              "room": "ZT",
+              "subject": "j.polski",
+              "teacher": "Bk",
+              "room": "26",
               "group": ""
             },
             {
@@ -4027,15 +4063,15 @@
           "time": "12:50-13:35",
           "days": [
             {
-              "subject": "informatyka",
-              "teacher": "Ha",
-              "room": "23",
-              "group": ""
-            },
-            {
               "subject": "",
               "teacher": "",
               "room": "",
+              "group": ""
+            },
+            {
+              "subject": "przyroda",
+              "teacher": "",
+              "room": "ZT",
               "group": ""
             },
             {
@@ -4045,9 +4081,9 @@
               "group": ""
             },
             {
-              "subject": "wf",
-              "teacher": "Sa",
-              "room": "s1",
+              "subject": "zaj. wych.",
+              "teacher": "Pn",
+              "room": "28",
               "group": ""
             },
             {
@@ -4106,9 +4142,9 @@
           "time": "8:00- 8:45",
           "days": [
             {
-              "subject": "matematyka",
-              "teacher": "WY",
-              "room": "25",
+              "subject": "informatyka",
+              "teacher": "Ha",
+              "room": "23",
               "group": ""
             },
             {
@@ -4130,9 +4166,9 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
-              "room": "",
+              "subject": "matematyka",
+              "teacher": "WY",
+              "room": "25",
               "group": ""
             }
           ]
@@ -4203,7 +4239,7 @@
             },
             {
               "subject": "przyroda",
-              "teacher": "Pl",
+              "teacher": "",
               "room": "ZT",
               "group": ""
             }
@@ -4239,7 +4275,7 @@
             },
             {
               "subject": "przyroda",
-              "teacher": "Pl",
+              "teacher": "",
               "room": "ZT",
               "group": ""
             }
@@ -4251,7 +4287,7 @@
           "days": [
             {
               "subject": "przyroda",
-              "teacher": "Pl",
+              "teacher": "",
               "room": "ZT",
               "group": ""
             },
@@ -4304,9 +4340,9 @@
               "group": ""
             },
             {
-              "subject": "informatyka",
-              "teacher": "Ha",
-              "room": "23",
+              "subject": "",
+              "teacher": "",
+              "room": "",
               "group": ""
             },
             {
@@ -4371,9 +4407,9 @@
               "group": ""
             },
             {
-              "subject": "e_wczesnoszk",
-              "teacher": "Lj",
-              "room": "15",
+              "subject": "",
+              "teacher": "",
+              "room": "",
               "group": ""
             },
             {
@@ -4389,9 +4425,9 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
-              "room": "",
+              "subject": "e_wczesnoszk",
+              "teacher": "Lj",
+              "room": "15",
               "group": ""
             }
           ]
@@ -4515,9 +4551,9 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
-              "room": "",
+              "subject": "e_wczesnoszk",
+              "teacher": "Lj",
+              "room": "s1",
               "group": ""
             },
             {
@@ -4527,9 +4563,9 @@
               "group": ""
             },
             {
-              "subject": "e_wczesnoszk",
-              "teacher": "Lj",
-              "room": "s1",
+              "subject": "",
+              "teacher": "",
+              "room": "",
               "group": ""
             },
             {
@@ -4588,9 +4624,9 @@
           "time": "8:00- 8:45",
           "days": [
             {
-              "subject": "",
-              "teacher": "",
-              "room": "",
+              "subject": "e_wczesnoszk",
+              "teacher": "Ma",
+              "room": "9",
               "group": ""
             },
             {
@@ -4612,9 +4648,9 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
-              "room": "",
+              "subject": "e_wczesnoszk",
+              "teacher": "Ma",
+              "room": "s1",
               "group": ""
             }
           ]
@@ -4626,7 +4662,7 @@
             {
               "subject": "e_wczesnoszk",
               "teacher": "Ma",
-              "room": "9",
+              "room": "s3",
               "group": ""
             },
             {
@@ -4666,8 +4702,8 @@
               "group": ""
             },
             {
-              "subject": "j.angielski",
-              "teacher": "KE",
+              "subject": "e_wczesnoszk",
+              "teacher": "Ma",
               "room": "9",
               "group": ""
             },
@@ -4678,9 +4714,9 @@
               "group": ""
             },
             {
-              "subject": "j.angielski",
-              "teacher": "KE",
-              "room": "9",
+              "subject": "e_wczesnoszk",
+              "teacher": "Ma",
+              "room": "s3",
               "group": ""
             },
             {
@@ -4702,9 +4738,9 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
-              "room": "",
+              "subject": "j.angielski",
+              "teacher": "KE",
+              "room": "9",
               "group": ""
             },
             {
@@ -4732,9 +4768,9 @@
           "time": "11:45-12:30",
           "days": [
             {
-              "subject": "e_wczesnoszk",
-              "teacher": "Ma",
-              "room": "s3",
+              "subject": "",
+              "teacher": "",
+              "room": "",
               "group": ""
             },
             {
@@ -4744,51 +4780,15 @@
               "group": ""
             },
             {
-              "subject": "e_wczesnoszk",
-              "teacher": "Ma",
-              "room": "s3",
+              "subject": "",
+              "teacher": "",
+              "room": "",
               "group": ""
             },
             {
-              "subject": "e_wczesnoszk",
-              "teacher": "Ma",
+              "subject": "j.angielski",
+              "teacher": "KE",
               "room": "9",
-              "group": ""
-            },
-            {
-              "subject": "e_wczesnoszk",
-              "teacher": "Ma",
-              "room": "9",
-              "group": ""
-            }
-          ]
-        },
-        {
-          "lesson_nr": "6",
-          "time": "12:50-13:35",
-          "days": [
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
               "group": ""
             },
             {
@@ -4921,7 +4921,7 @@
             {
               "subject": "e_wczesnoszk",
               "teacher": "Su",
-              "room": "s1",
+              "room": "s3",
               "group": ""
             },
             {
@@ -5011,7 +5011,7 @@
             {
               "subject": "e_wczesnoszk",
               "teacher": "Su",
-              "room": "s3",
+              "room": "s1",
               "group": ""
             },
             {
@@ -5293,8 +5293,8 @@
           "time": "8:00- 8:45",
           "days": [
             {
-              "subject": "j.angielski",
-              "teacher": "Pn",
+              "subject": "religia",
+              "teacher": "PG",
               "room": "24",
               "group": ""
             },
@@ -5311,15 +5311,15 @@
               "group": ""
             },
             {
-              "subject": "e_wczesnoszk",
-              "teacher": "Mm",
-              "room": "24",
+              "subject": "",
+              "teacher": "",
+              "room": "",
               "group": ""
             },
             {
               "subject": "e_wczesnoszk",
               "teacher": "Mm",
-              "room": "24",
+              "room": "23",
               "group": ""
             }
           ]
@@ -5365,26 +5365,26 @@
           "time": "9:50-10:35",
           "days": [
             {
-              "subject": "religia",
-              "teacher": "PG",
-              "room": "24",
-              "group": ""
-            },
-            {
-              "subject": "e_wczesnoszk",
-              "teacher": "Mm",
-              "room": "24",
-              "group": ""
-            },
-            {
-              "subject": "e_wczesnoszk",
-              "teacher": "Mm",
-              "room": "24",
-              "group": ""
-            },
-            {
               "subject": "j.angielski",
               "teacher": "Pn",
+              "room": "24",
+              "group": ""
+            },
+            {
+              "subject": "e_wczesnoszk",
+              "teacher": "Mm",
+              "room": "24",
+              "group": ""
+            },
+            {
+              "subject": "e_wczesnoszk",
+              "teacher": "Mm",
+              "room": "24",
+              "group": ""
+            },
+            {
+              "subject": "e_wczesnoszk",
+              "teacher": "Mm",
               "room": "24",
               "group": ""
             },
@@ -5439,7 +5439,7 @@
             {
               "subject": "e_wczesnoszk",
               "teacher": "Mm",
-              "room": "23",
+              "room": "24",
               "group": ""
             },
             {
@@ -5455,9 +5455,9 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
-              "room": "",
+              "subject": "j.angielski",
+              "teacher": "Pn",
+              "room": "24",
               "group": ""
             },
             {
@@ -5540,9 +5540,9 @@
               "group": ""
             },
             {
-              "subject": "e_wczesnoszk",
-              "teacher": "Cc",
-              "room": "17",
+              "subject": "",
+              "teacher": "",
+              "room": "",
               "group": ""
             }
           ]
@@ -5576,9 +5576,9 @@
               "group": ""
             },
             {
-              "subject": "e_wczesnoszk",
-              "teacher": "Cc",
-              "room": "23",
+              "subject": "",
+              "teacher": "",
+              "room": "",
               "group": ""
             }
           ]
@@ -5660,15 +5660,15 @@
           "time": "11:45-12:30",
           "days": [
             {
-              "subject": "",
-              "teacher": "",
-              "room": "",
+              "subject": "e_wczesnoszk",
+              "teacher": "Cc",
+              "room": "17",
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
-              "room": "",
+              "subject": "e_wczesnoszk",
+              "teacher": "Cc",
+              "room": "23",
               "group": ""
             },
             {
@@ -5757,15 +5757,15 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
-              "room": "",
+              "subject": "e_wczesnoszk",
+              "teacher": "Pj",
+              "room": "18",
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
-              "room": "",
+              "subject": "e_wczesnoszk",
+              "teacher": "Pj",
+              "room": "18",
               "group": ""
             }
           ]
@@ -5793,15 +5793,15 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
-              "room": "",
+              "subject": "e_wczesnoszk",
+              "teacher": "Pj",
+              "room": "18",
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
-              "room": "",
+              "subject": "e_wczesnoszk",
+              "teacher": "Pj",
+              "room": "18",
               "group": ""
             }
           ]
@@ -5871,9 +5871,9 @@
               "group": ""
             },
             {
-              "subject": "e_wczesnoszk",
-              "teacher": "Pj",
-              "room": "18",
+              "subject": "",
+              "teacher": "",
+              "room": "",
               "group": ""
             }
           ]
@@ -5883,9 +5883,9 @@
           "time": "11:45-12:30",
           "days": [
             {
-              "subject": "e_wczesnoszk",
-              "teacher": "Pj",
-              "room": "18",
+              "subject": "",
+              "teacher": "",
+              "room": "",
               "group": ""
             },
             {
@@ -5898,42 +5898,6 @@
               "subject": "religia",
               "teacher": "PG",
               "room": "18",
-              "group": ""
-            },
-            {
-              "subject": "e_wczesnoszk",
-              "teacher": "Pj",
-              "room": "18",
-              "group": ""
-            },
-            {
-              "subject": "e_wczesnoszk",
-              "teacher": "Pj",
-              "room": "18",
-              "group": ""
-            }
-          ]
-        },
-        {
-          "lesson_nr": "6",
-          "time": "12:50-13:35",
-          "days": [
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
               "group": ""
             },
             {
@@ -6227,9 +6191,9 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
-              "room": "",
+              "subject": "e_wczesnoszk",
+              "teacher": "Mb",
+              "room": "8",
               "group": ""
             },
             {
@@ -6263,9 +6227,9 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
-              "room": "",
+              "subject": "e_wczesnoszk",
+              "teacher": "Mb",
+              "room": "8",
               "group": ""
             },
             {
@@ -6301,7 +6265,7 @@
             {
               "subject": "e_wczesnoszk",
               "teacher": "Mb",
-              "room": "8",
+              "room": "s1",
               "group": ""
             },
             {
@@ -6347,9 +6311,9 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
-              "room": "",
+              "subject": "e_wczesnoszk",
+              "teacher": "Mb",
+              "room": "8",
               "group": ""
             },
             {
@@ -6365,15 +6329,15 @@
           "time": "11:45-12:30",
           "days": [
             {
-              "subject": "e_wczesnoszk",
-              "teacher": "Mb",
-              "room": "8",
+              "subject": "",
+              "teacher": "",
+              "room": "",
               "group": ""
             },
             {
-              "subject": "e_wczesnoszk",
-              "teacher": "Mb",
-              "room": "8",
+              "subject": "",
+              "teacher": "",
+              "room": "",
               "group": ""
             },
             {
@@ -6383,45 +6347,9 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
               "subject": "e_wczesnoszk",
               "teacher": "Mb",
               "room": "8",
-              "group": ""
-            }
-          ]
-        },
-        {
-          "lesson_nr": "6",
-          "time": "12:50-13:35",
-          "days": [
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "e_wczesnoszk",
-              "teacher": "Mb",
-              "room": "s1",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
               "group": ""
             },
             {
@@ -6480,8 +6408,8 @@
           "time": "8:00- 8:45",
           "days": [
             {
-              "subject": "religia",
-              "teacher": "PG",
+              "subject": "e_wczesnoszk",
+              "teacher": "LM",
               "room": "16",
               "group": ""
             },
@@ -6552,8 +6480,8 @@
           "time": "9:50-10:35",
           "days": [
             {
-              "subject": "e_wczesnoszk",
-              "teacher": "LM",
+              "subject": "religia",
+              "teacher": "PG",
               "room": "16",
               "group": ""
             },
@@ -6566,7 +6494,7 @@
             {
               "subject": "e_wczesnoszk",
               "teacher": "LM",
-              "room": "s3",
+              "room": "16",
               "group": ""
             },
             {
@@ -6638,7 +6566,7 @@
             {
               "subject": "e_wczesnoszk",
               "teacher": "LM",
-              "room": "16",
+              "room": "s3",
               "group": ""
             },
             {
@@ -6964,15 +6892,15 @@
           "time": "8:00- 8:45",
           "days": [
             {
-              "subject": "",
+              "subject": "informatyka",
               "teacher": "",
-              "room": "",
+              "room": "23",
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "informatyka",
               "teacher": "",
-              "room": "",
+              "room": "23",
               "group": ""
             },
             {
@@ -7048,15 +6976,15 @@
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "informatyka",
               "teacher": "",
-              "room": "",
+              "room": "23",
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "informatyka",
               "teacher": "",
-              "room": "",
+              "room": "6g",
               "group": ""
             },
             {
@@ -7120,9 +7048,9 @@
               "group": ""
             },
             {
-              "subject": "informatyka",
+              "subject": "",
               "teacher": "",
-              "room": "6g",
+              "room": "",
               "group": ""
             },
             {
@@ -7144,9 +7072,9 @@
           "time": "12:50-13:35",
           "days": [
             {
-              "subject": "informatyka",
+              "subject": "",
               "teacher": "",
-              "room": "23",
+              "room": "",
               "group": ""
             },
             {
@@ -7162,9 +7090,9 @@
               "group": ""
             },
             {
-              "subject": "informatyka",
+              "subject": "",
               "teacher": "",
-              "room": "23",
+              "room": "",
               "group": ""
             },
             {
@@ -7337,9 +7265,9 @@
               "group": ""
             },
             {
-              "subject": "wf",
+              "subject": "",
               "teacher": "",
-              "room": "sg2",
+              "room": "",
               "group": ""
             },
             {
@@ -7409,9 +7337,9 @@
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "wf",
               "teacher": "",
-              "room": "",
+              "room": "sg1",
               "group": ""
             },
             {
@@ -7484,7 +7412,7 @@
             {
               "subject": "religia",
               "teacher": "",
-              "room": "16",
+              "room": "24",
               "group": ""
             },
             {
@@ -7556,7 +7484,7 @@
             {
               "subject": "religia",
               "teacher": "",
-              "room": "24",
+              "room": "16",
               "group": ""
             },
             {
@@ -8331,9 +8259,9 @@
           "time": "8:00- 8:45",
           "days": [
             {
-              "subject": "",
+              "subject": "e_wczesnoszk",
               "teacher": "",
-              "room": "",
+              "room": "16",
               "group": ""
             },
             {
@@ -8403,9 +8331,9 @@
           "time": "9:50-10:35",
           "days": [
             {
-              "subject": "e_wczesnoszk",
+              "subject": "",
               "teacher": "",
-              "room": "16",
+              "room": "",
               "group": ""
             },
             {
@@ -8417,7 +8345,7 @@
             {
               "subject": "e_wczesnoszk",
               "teacher": "",
-              "room": "s3",
+              "room": "16",
               "group": ""
             },
             {
@@ -8489,7 +8417,7 @@
             {
               "subject": "e_wczesnoszk",
               "teacher": "",
-              "room": "16",
+              "room": "s3",
               "group": ""
             },
             {
@@ -8560,9 +8488,9 @@
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "e_wczesnoszk",
               "teacher": "",
-              "room": "",
+              "room": "8",
               "group": ""
             },
             {
@@ -8596,9 +8524,9 @@
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "e_wczesnoszk",
               "teacher": "",
-              "room": "",
+              "room": "8",
               "group": ""
             },
             {
@@ -8634,7 +8562,7 @@
             {
               "subject": "e_wczesnoszk",
               "teacher": "",
-              "room": "8",
+              "room": "s1",
               "group": ""
             },
             {
@@ -8680,9 +8608,9 @@
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "e_wczesnoszk",
               "teacher": "",
-              "room": "",
+              "room": "8",
               "group": ""
             },
             {
@@ -8698,15 +8626,15 @@
           "time": "11:45-12:30",
           "days": [
             {
-              "subject": "e_wczesnoszk",
+              "subject": "",
               "teacher": "",
-              "room": "8",
+              "room": "",
               "group": ""
             },
             {
-              "subject": "e_wczesnoszk",
+              "subject": "",
               "teacher": "",
-              "room": "8",
+              "room": "",
               "group": ""
             },
             {
@@ -8716,45 +8644,9 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
               "subject": "e_wczesnoszk",
               "teacher": "",
               "room": "8",
-              "group": ""
-            }
-          ]
-        },
-        {
-          "lesson_nr": "6",
-          "time": "12:50-13:35",
-          "days": [
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "e_wczesnoszk",
-              "teacher": "",
-              "room": "s1",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
               "group": ""
             },
             {
@@ -8831,15 +8723,15 @@
               "group": ""
             },
             {
-              "subject": "e_wczesnoszk",
+              "subject": "",
               "teacher": "",
-              "room": "24",
+              "room": "",
               "group": ""
             },
             {
               "subject": "e_wczesnoszk",
               "teacher": "",
-              "room": "24",
+              "room": "23",
               "group": ""
             }
           ]
@@ -8903,9 +8795,9 @@
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "e_wczesnoszk",
               "teacher": "",
-              "room": "",
+              "room": "24",
               "group": ""
             },
             {
@@ -8959,7 +8851,7 @@
             {
               "subject": "e_wczesnoszk",
               "teacher": "",
-              "room": "23",
+              "room": "24",
               "group": ""
             },
             {
@@ -9054,15 +8946,15 @@
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "e_wczesnoszk",
               "teacher": "",
-              "room": "",
+              "room": "18",
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "e_wczesnoszk",
               "teacher": "",
-              "room": "",
+              "room": "18",
               "group": ""
             }
           ]
@@ -9090,15 +8982,15 @@
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "e_wczesnoszk",
               "teacher": "",
-              "room": "",
+              "room": "18",
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "e_wczesnoszk",
               "teacher": "",
-              "room": "",
+              "room": "18",
               "group": ""
             }
           ]
@@ -9168,9 +9060,9 @@
               "group": ""
             },
             {
-              "subject": "e_wczesnoszk",
+              "subject": "",
               "teacher": "",
-              "room": "18",
+              "room": "",
               "group": ""
             }
           ]
@@ -9180,18 +9072,6 @@
           "time": "11:45-12:30",
           "days": [
             {
-              "subject": "e_wczesnoszk",
-              "teacher": "",
-              "room": "18",
-              "group": ""
-            },
-            {
-              "subject": "e_wczesnoszk",
-              "teacher": "",
-              "room": "18",
-              "group": ""
-            },
-            {
               "subject": "",
               "teacher": "",
               "room": "",
@@ -9201,30 +9081,6 @@
               "subject": "e_wczesnoszk",
               "teacher": "",
               "room": "18",
-              "group": ""
-            },
-            {
-              "subject": "e_wczesnoszk",
-              "teacher": "",
-              "room": "18",
-              "group": ""
-            }
-          ]
-        },
-        {
-          "lesson_nr": "6",
-          "time": "12:50-13:35",
-          "days": [
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
               "group": ""
             },
             {
@@ -9319,9 +9175,9 @@
               "group": ""
             },
             {
-              "subject": "e_wczesnoszk",
+              "subject": "",
               "teacher": "",
-              "room": "17",
+              "room": "",
               "group": ""
             }
           ]
@@ -9355,9 +9211,9 @@
               "group": ""
             },
             {
-              "subject": "e_wczesnoszk",
+              "subject": "",
               "teacher": "",
-              "room": "23",
+              "room": "",
               "group": ""
             }
           ]
@@ -9439,15 +9295,15 @@
           "time": "11:45-12:30",
           "days": [
             {
-              "subject": "",
+              "subject": "e_wczesnoszk",
               "teacher": "",
-              "room": "",
+              "room": "17",
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "e_wczesnoszk",
               "teacher": "",
-              "room": "",
+              "room": "23",
               "group": ""
             },
             {
@@ -9524,9 +9380,9 @@
               "group": ""
             },
             {
-              "subject": "e_wczesnoszk",
+              "subject": "",
               "teacher": "",
-              "room": "15",
+              "room": "",
               "group": ""
             },
             {
@@ -9542,9 +9398,9 @@
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "e_wczesnoszk",
               "teacher": "",
-              "room": "",
+              "room": "15",
               "group": ""
             }
           ]
@@ -9668,9 +9524,9 @@
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "e_wczesnoszk",
               "teacher": "",
-              "room": "",
+              "room": "s1",
               "group": ""
             },
             {
@@ -9680,9 +9536,9 @@
               "group": ""
             },
             {
-              "subject": "e_wczesnoszk",
+              "subject": "",
               "teacher": "",
-              "room": "s1",
+              "room": "",
               "group": ""
             },
             {
@@ -9777,9 +9633,9 @@
           "time": "8:00- 8:45",
           "days": [
             {
-              "subject": "",
+              "subject": "e_wczesnoszk",
               "teacher": "",
-              "room": "",
+              "room": "9",
               "group": ""
             },
             {
@@ -9801,9 +9657,9 @@
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "e_wczesnoszk",
               "teacher": "",
-              "room": "",
+              "room": "s1",
               "group": ""
             }
           ]
@@ -9815,7 +9671,7 @@
             {
               "subject": "e_wczesnoszk",
               "teacher": "",
-              "room": "9",
+              "room": "s3",
               "group": ""
             },
             {
@@ -9855,9 +9711,9 @@
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "e_wczesnoszk",
               "teacher": "",
-              "room": "",
+              "room": "9",
               "group": ""
             },
             {
@@ -9867,9 +9723,9 @@
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "e_wczesnoszk",
               "teacher": "",
-              "room": "",
+              "room": "s3",
               "group": ""
             },
             {
@@ -9900,42 +9756,6 @@
               "subject": "e_wczesnoszk",
               "teacher": "",
               "room": "9",
-              "group": ""
-            },
-            {
-              "subject": "e_wczesnoszk",
-              "teacher": "",
-              "room": "9",
-              "group": ""
-            },
-            {
-              "subject": "e_wczesnoszk",
-              "teacher": "",
-              "room": "9",
-              "group": ""
-            }
-          ]
-        },
-        {
-          "lesson_nr": "5",
-          "time": "11:45-12:30",
-          "days": [
-            {
-              "subject": "e_wczesnoszk",
-              "teacher": "",
-              "room": "s3",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "e_wczesnoszk",
-              "teacher": "",
-              "room": "s3",
               "group": ""
             },
             {
@@ -10074,7 +9894,7 @@
             {
               "subject": "e_wczesnoszk",
               "teacher": "",
-              "room": "s1",
+              "room": "s3",
               "group": ""
             },
             {
@@ -10164,7 +9984,7 @@
             {
               "subject": "e_wczesnoszk",
               "teacher": "",
-              "room": "s3",
+              "room": "s1",
               "group": ""
             },
             {
@@ -10572,9 +10392,9 @@
               "group": ""
             },
             {
-              "subject": "j.polski",
+              "subject": "",
               "teacher": "",
-              "room": "27g",
+              "room": "",
               "group": ""
             },
             {
@@ -10596,13 +10416,13 @@
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "j.polski",
               "teacher": "",
-              "room": "",
+              "room": "27g",
               "group": ""
             },
             {
-              "subject": "zaj. wych.",
+              "subject": "j.polski",
               "teacher": "",
               "room": "27g",
               "group": ""
@@ -10674,7 +10494,7 @@
               "group": ""
             },
             {
-              "subject": "j.polski",
+              "subject": "zaj. wych.",
               "teacher": "",
               "room": "27g",
               "group": ""
@@ -10783,9 +10603,9 @@
               "group": ""
             },
             {
-              "subject": "j.polski",
+              "subject": "",
               "teacher": "",
-              "room": "26",
+              "room": "",
               "group": ""
             },
             {
@@ -10903,9 +10723,9 @@
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "j.polski",
               "teacher": "",
-              "room": "",
+              "room": "26",
               "group": ""
             },
             {
@@ -11614,9 +11434,9 @@
               "group": ""
             },
             {
-              "subject": "j.angielski",
+              "subject": "",
               "teacher": "",
-              "room": "14g",
+              "room": "",
               "group": ""
             }
           ]
@@ -11632,9 +11452,9 @@
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "j.angielski",
               "teacher": "",
-              "room": "",
+              "room": "14g",
               "group": ""
             },
             {
@@ -11891,9 +11711,9 @@
               "group": ""
             },
             {
-              "subject": "j.angielski",
+              "subject": "",
               "teacher": "",
-              "room": "9",
+              "room": "",
               "group": ""
             },
             {
@@ -11903,9 +11723,9 @@
               "group": ""
             },
             {
-              "subject": "j.angielski",
+              "subject": "",
               "teacher": "",
-              "room": "9",
+              "room": "",
               "group": ""
             },
             {
@@ -11927,9 +11747,9 @@
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "j.angielski",
               "teacher": "",
-              "room": "",
+              "room": "9",
               "group": ""
             },
             {
@@ -11975,9 +11795,9 @@
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "j.angielski",
               "teacher": "",
-              "room": "",
+              "room": "9",
               "group": ""
             },
             {
@@ -12013,7 +11833,7 @@
             {
               "subject": "j.angielski",
               "teacher": "",
-              "room": "28",
+              "room": "27",
               "group": ""
             },
             {
@@ -12405,13 +12225,13 @@
             {
               "subject": "j.angielski",
               "teacher": "",
-              "room": "24",
+              "room": "12g",
               "group": ""
             },
             {
               "subject": "j.angielski",
               "teacher": "",
-              "room": "13g",
+              "room": "12g",
               "group": ""
             },
             {
@@ -12423,7 +12243,7 @@
             {
               "subject": "j.angielski",
               "teacher": "",
-              "room": "28",
+              "room": "11g",
               "group": ""
             },
             {
@@ -12457,15 +12277,15 @@
               "group": ""
             },
             {
-              "subject": "zaj. wych.",
+              "subject": "",
               "teacher": "",
-              "room": "28",
+              "room": "",
               "group": ""
             },
             {
-              "subject": "j.angielski",
+              "subject": "",
               "teacher": "",
-              "room": "15g",
+              "room": "",
               "group": ""
             }
           ]
@@ -12475,15 +12295,9 @@
           "time": "9:50-10:35",
           "days": [
             {
-              "subject": "",
+              "subject": "j.angielski",
               "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
+              "room": "24",
               "group": ""
             },
             {
@@ -12495,7 +12309,13 @@
             {
               "subject": "j.angielski",
               "teacher": "",
-              "room": "24",
+              "room": "28",
+              "group": ""
+            },
+            {
+              "subject": "j.angielski",
+              "teacher": "",
+              "room": "12g",
               "group": ""
             },
             {
@@ -12511,9 +12331,9 @@
           "time": "10:45-11:30",
           "days": [
             {
-              "subject": "",
+              "subject": "j.angielski",
               "teacher": "",
-              "room": "",
+              "room": "28",
               "group": ""
             },
             {
@@ -12565,9 +12385,9 @@
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "j.angielski",
               "teacher": "",
-              "room": "",
+              "room": "24",
               "group": ""
             },
             {
@@ -12601,9 +12421,9 @@
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "zaj. wych.",
               "teacher": "",
-              "room": "",
+              "room": "28",
               "group": ""
             },
             {
@@ -13901,42 +13721,6 @@
               "group": ""
             }
           ]
-        },
-        {
-          "lesson_nr": "8",
-          "time": "14:40-15:25",
-          "days": [
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            }
-          ]
         }
       ]
     },
@@ -14010,9 +13794,9 @@
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "historia",
               "teacher": "",
-              "room": "",
+              "room": "17g",
               "group": ""
             }
           ]
@@ -14064,9 +13848,9 @@
               "group": ""
             },
             {
-              "subject": "historia",
+              "subject": "",
               "teacher": "",
-              "room": "17g",
+              "room": "",
               "group": ""
             },
             {
@@ -14281,9 +14065,9 @@
           "time": "8:00- 8:45",
           "days": [
             {
-              "subject": "e_zdrowotna",
+              "subject": "",
               "teacher": "",
-              "room": "23g",
+              "room": "",
               "group": ""
             },
             {
@@ -14518,6 +14302,42 @@
               "subject": "historia",
               "teacher": "",
               "room": "23g",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            }
+          ]
+        },
+        {
+          "lesson_nr": "8",
+          "time": "14:40-15:25",
+          "days": [
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "e_zdrowotna",
+              "teacher": "",
+              "room": "23g",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
               "group": ""
             },
             {
@@ -15057,9 +14877,9 @@
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "zaj. wych.",
               "teacher": "",
-              "room": "",
+              "room": "ZT",
               "group": ""
             },
             {
@@ -15103,258 +14923,6 @@
               "subject": "",
               "teacher": "",
               "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            }
-          ]
-        },
-        {
-          "lesson_nr": "1",
-          "time": "8:00- 8:45",
-          "days": [
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "przyroda",
-              "teacher": "",
-              "room": "ZT",
-              "group": ""
-            }
-          ]
-        },
-        {
-          "lesson_nr": "2",
-          "time": "8:55- 9:40",
-          "days": [
-            {
-              "subject": "technika",
-              "teacher": "",
-              "room": "12g",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "przyroda",
-              "teacher": "",
-              "room": "ZT",
-              "group": ""
-            }
-          ]
-        },
-        {
-          "lesson_nr": "3",
-          "time": "9:50-10:35",
-          "days": [
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "technika",
-              "teacher": "",
-              "room": "12g",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "przyroda",
-              "teacher": "",
-              "room": "ZT",
-              "group": ""
-            },
-            {
-              "subject": "przyroda",
-              "teacher": "",
-              "room": "ZT",
-              "group": ""
-            }
-          ]
-        },
-        {
-          "lesson_nr": "4",
-          "time": "10:45-11:30",
-          "days": [
-            {
-              "subject": "przyroda",
-              "teacher": "",
-              "room": "ZT",
-              "group": ""
-            },
-            {
-              "subject": "technika",
-              "teacher": "",
-              "room": "12g",
-              "group": ""
-            },
-            {
-              "subject": "technika",
-              "teacher": "",
-              "room": "12g",
-              "group": ""
-            },
-            {
-              "subject": "przyroda",
-              "teacher": "",
-              "room": "ZT",
-              "group": ""
-            },
-            {
-              "subject": "przyroda",
-              "teacher": "",
-              "room": "ZT",
-              "group": ""
-            }
-          ]
-        },
-        {
-          "lesson_nr": "5",
-          "time": "11:45-12:30",
-          "days": [
-            {
-              "subject": "przyroda",
-              "teacher": "",
-              "room": "ZT",
-              "group": ""
-            },
-            {
-              "subject": "technika",
-              "teacher": "",
-              "room": "12g",
-              "group": ""
-            },
-            {
-              "subject": "technika",
-              "teacher": "",
-              "room": "12g",
-              "group": ""
-            },
-            {
-              "subject": "przyroda",
-              "teacher": "",
-              "room": "ZT",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            }
-          ]
-        },
-        {
-          "lesson_nr": "6",
-          "time": "12:50-13:35",
-          "days": [
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            }
-          ]
-        },
-        {
-          "lesson_nr": "7",
-          "time": "13:45-14:30",
-          "days": [
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "zaj. wych.",
-              "teacher": "",
-              "room": "30g",
               "group": ""
             },
             {
@@ -15840,9 +15408,9 @@
               "group": ""
             },
             {
-              "subject": "matematyka",
+              "subject": "",
               "teacher": "",
-              "room": "13g",
+              "room": "",
               "group": ""
             },
             {
@@ -15912,9 +15480,9 @@
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "matematyka",
               "teacher": "",
-              "room": "",
+              "room": "13g",
               "group": ""
             },
             {
@@ -16569,9 +16137,9 @@
           "time": "8:00- 8:45",
           "days": [
             {
-              "subject": "matematyka",
+              "subject": "",
               "teacher": "",
-              "room": "25",
+              "room": "",
               "group": ""
             },
             {
@@ -16593,9 +16161,9 @@
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "matematyka",
               "teacher": "",
-              "room": "",
+              "room": "25",
               "group": ""
             }
           ]
@@ -16770,6 +16338,42 @@
               "subject": "matematyka",
               "teacher": "",
               "room": "13g",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            }
+          ]
+        },
+        {
+          "lesson_nr": "7",
+          "time": "13:45-14:30",
+          "days": [
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
               "group": ""
             },
             {
@@ -17123,9 +16727,9 @@
           "time": "8:00- 8:45",
           "days": [
             {
-              "subject": "",
+              "subject": "geografia",
               "teacher": "",
-              "room": "",
+              "room": "25g",
               "group": ""
             },
             {
@@ -17363,9 +16967,9 @@
               "group": ""
             },
             {
-              "subject": "geografia",
+              "subject": "",
               "teacher": "",
-              "room": "25g",
+              "room": "",
               "group": ""
             }
           ]
@@ -17424,9 +17028,9 @@
               "group": ""
             },
             {
-              "subject": "e_dla_bezp",
+              "subject": "",
               "teacher": "",
-              "room": "24g",
+              "room": "",
               "group": ""
             },
             {
@@ -17478,9 +17082,9 @@
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "wf",
               "teacher": "",
-              "room": "",
+              "room": "sg1",
               "group": ""
             }
           ]
@@ -17568,9 +17172,9 @@
               "group": ""
             },
             {
-              "subject": "wf",
+              "subject": "e_dla_bezp",
               "teacher": "",
-              "room": "sg1",
+              "room": "28g",
               "group": ""
             },
             {
@@ -17731,9 +17335,9 @@
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "wf",
               "teacher": "",
-              "room": "",
+              "room": "s3",
               "group": ""
             },
             {
@@ -17787,7 +17391,7 @@
             {
               "subject": "wf",
               "teacher": "",
-              "room": "s2",
+              "room": "s1",
               "group": ""
             },
             {
@@ -17911,9 +17515,9 @@
               "group": ""
             },
             {
-              "subject": "wf",
+              "subject": "",
               "teacher": "",
-              "room": "s1",
+              "room": "",
               "group": ""
             },
             {
@@ -18239,49 +17843,6 @@
               "subject": "wf",
               "teacher": "",
               "room": "sg1",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "A.Babczyńska (BC)",
-      "url": "https://sp3.czerwionka-leszczyny.pl/szkola/plan_lekcji/plany/n46.html",
-      "title": "A.Babczyńska (BC)",
-      "lessons": [
-        {
-          "lesson_nr": "0",
-          "time": "7:05- 7:50",
-          "days": [
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
               "group": ""
             },
             {
@@ -18704,7 +18265,7 @@
             },
             {
               "subject": "przyroda",
-              "teacher": "Pl",
+              "teacher": "",
               "room": "",
               "group": ""
             }
@@ -18733,14 +18294,14 @@
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "przyroda",
               "teacher": "",
               "room": "",
               "group": ""
             },
             {
               "subject": "przyroda",
-              "teacher": "Pl",
+              "teacher": "",
               "room": "",
               "group": ""
             }
@@ -18770,13 +18331,13 @@
             },
             {
               "subject": "przyroda",
-              "teacher": "Pl",
+              "teacher": "",
               "room": "",
               "group": ""
             },
             {
               "subject": "przyroda",
-              "teacher": "Pl",
+              "teacher": "",
               "room": "",
               "group": ""
             }
@@ -18787,13 +18348,19 @@
           "time": "10:45-11:30",
           "days": [
             {
-              "subject": "przyroda",
-              "teacher": "Pl",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "technika",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "technika",
               "teacher": "",
               "room": "",
               "group": ""
@@ -18806,13 +18373,7 @@
             },
             {
               "subject": "przyroda",
-              "teacher": "Pl",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "przyroda",
-              "teacher": "Pl",
+              "teacher": "",
               "room": "",
               "group": ""
             }
@@ -18824,7 +18385,25 @@
           "days": [
             {
               "subject": "przyroda",
-              "teacher": "Pl",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "technika",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "technika",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "przyroda",
+              "teacher": "",
               "room": "",
               "group": ""
             },
@@ -18833,7 +18412,13 @@
               "teacher": "",
               "room": "",
               "group": ""
-            },
+            }
+          ]
+        },
+        {
+          "lesson_nr": "6",
+          "time": "12:50-13:35",
+          "days": [
             {
               "subject": "",
               "teacher": "",
@@ -18842,7 +18427,55 @@
             },
             {
               "subject": "przyroda",
-              "teacher": "Pl",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            }
+          ]
+        },
+        {
+          "lesson_nr": "7",
+          "time": "13:45-14:30",
+          "days": [
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "zaj. wych.",
+              "teacher": "MO",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
@@ -18873,6 +18506,114 @@
             },
             {
               "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            }
+          ]
+        },
+        {
+          "lesson_nr": "1",
+          "time": "8:00- 8:45",
+          "days": [
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            }
+          ]
+        },
+        {
+          "lesson_nr": "2",
+          "time": "8:55- 9:40",
+          "days": [
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            }
+          ]
+        },
+        {
+          "lesson_nr": "3",
+          "time": "9:50-10:35",
+          "days": [
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "technika",
               "teacher": "",
               "room": "",
               "group": ""
@@ -19620,8 +19361,8 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "e_wczesnoszk",
+              "teacher": "Mb",
               "room": "",
               "group": ""
             },
@@ -19656,8 +19397,8 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "e_wczesnoszk",
+              "teacher": "Mb",
               "room": "",
               "group": ""
             },
@@ -19692,8 +19433,8 @@
               "group": ""
             },
             {
-              "subject": "e_wczesnoszk",
-              "teacher": "Mb",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
@@ -19740,8 +19481,8 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "e_wczesnoszk",
+              "teacher": "Mb",
               "room": "",
               "group": ""
             },
@@ -19758,18 +19499,6 @@
           "time": "11:45-12:30",
           "days": [
             {
-              "subject": "e_wczesnoszk",
-              "teacher": "Mb",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "e_wczesnoszk",
-              "teacher": "Mb",
-              "room": "",
-              "group": ""
-            },
-            {
               "subject": "",
               "teacher": "",
               "room": "",
@@ -19782,8 +19511,20 @@
               "group": ""
             },
             {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
               "subject": "e_wczesnoszk",
               "teacher": "Mb",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             }
@@ -19837,8 +19578,8 @@
           "time": "8:00- 8:45",
           "days": [
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "e_wczesnoszk",
+              "teacher": "Ma",
               "room": "",
               "group": ""
             },
@@ -19873,8 +19614,8 @@
           "time": "8:55- 9:40",
           "days": [
             {
-              "subject": "e_wczesnoszk",
-              "teacher": "Ma",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
@@ -19915,8 +19656,8 @@
               "group": ""
             },
             {
-              "subject": "j.angielski",
-              "teacher": "KE",
+              "subject": "e_wczesnoszk",
+              "teacher": "Ma",
               "room": "",
               "group": ""
             },
@@ -19927,8 +19668,8 @@
               "group": ""
             },
             {
-              "subject": "j.angielski",
-              "teacher": "KE",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
@@ -19951,8 +19692,8 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "j.angielski",
+              "teacher": "KE",
               "room": "",
               "group": ""
             },
@@ -19999,14 +19740,14 @@
               "group": ""
             },
             {
-              "subject": "e_wczesnoszk",
-              "teacher": "Ma",
+              "subject": "j.angielski",
+              "teacher": "KE",
               "room": "",
               "group": ""
             },
             {
-              "subject": "e_wczesnoszk",
-              "teacher": "Ma",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             }
@@ -20066,8 +19807,8 @@
               "group": ""
             },
             {
-              "subject": "e_wczesnoszk",
-              "teacher": "Lj",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
@@ -20084,8 +19825,8 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "e_wczesnoszk",
+              "teacher": "Lj",
               "room": "",
               "group": ""
             }
@@ -20319,8 +20060,8 @@
           "time": "8:00- 8:45",
           "days": [
             {
-              "subject": "religia",
-              "teacher": "PG",
+              "subject": "e_wczesnoszk",
+              "teacher": "LM",
               "room": "",
               "group": ""
             },
@@ -20391,8 +20132,8 @@
           "time": "9:50-10:35",
           "days": [
             {
-              "subject": "e_wczesnoszk",
-              "teacher": "LM",
+              "subject": "religia",
+              "teacher": "PG",
               "room": "",
               "group": ""
             },
@@ -20403,8 +20144,8 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "e_wczesnoszk",
+              "teacher": "LM",
               "room": "",
               "group": ""
             },
@@ -20435,42 +20176,6 @@
             {
               "subject": "e_wczesnoszk",
               "teacher": "LM",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "e_wczesnoszk",
-              "teacher": "LM",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            }
-          ]
-        },
-        {
-          "lesson_nr": "5",
-          "time": "11:45-12:30",
-          "days": [
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
               "room": "",
               "group": ""
             },
@@ -20566,8 +20271,8 @@
               "group": ""
             },
             {
-              "subject": "e_wczesnoszk",
-              "teacher": "Cc",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             }
@@ -20686,8 +20391,8 @@
           "time": "11:45-12:30",
           "days": [
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "e_wczesnoszk",
+              "teacher": "Cc",
               "room": "",
               "group": ""
             },
@@ -20783,14 +20488,14 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "e_wczesnoszk",
+              "teacher": "Pj",
               "room": "",
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "e_wczesnoszk",
+              "teacher": "Pj",
               "room": "",
               "group": ""
             }
@@ -20819,14 +20524,14 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "e_wczesnoszk",
+              "teacher": "Pj",
               "room": "",
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "e_wczesnoszk",
+              "teacher": "Pj",
               "room": "",
               "group": ""
             }
@@ -20897,8 +20602,8 @@
               "group": ""
             },
             {
-              "subject": "e_wczesnoszk",
-              "teacher": "Pj",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             }
@@ -20909,8 +20614,8 @@
           "time": "11:45-12:30",
           "days": [
             {
-              "subject": "e_wczesnoszk",
-              "teacher": "Pj",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
@@ -20923,42 +20628,6 @@
             {
               "subject": "religia",
               "teacher": "PG",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "e_wczesnoszk",
-              "teacher": "Pj",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "e_wczesnoszk",
-              "teacher": "Pj",
-              "room": "",
-              "group": ""
-            }
-          ]
-        },
-        {
-          "lesson_nr": "6",
-          "time": "12:50-13:35",
-          "days": [
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
               "room": "",
               "group": ""
             },
@@ -21434,14 +21103,14 @@
           "time": "8:00- 8:45",
           "days": [
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "informatyka",
+              "teacher": "Ha",
               "room": "",
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "informatyka",
+              "teacher": "Ha",
               "room": "",
               "group": ""
             },
@@ -21458,8 +21127,8 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "e_wczesnoszk",
+              "teacher": "Mm",
               "room": "",
               "group": ""
             }
@@ -21494,8 +21163,8 @@
               "group": ""
             },
             {
-              "subject": "e_wczesnoszk",
-              "teacher": "Cc",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             }
@@ -21518,8 +21187,8 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "informatyka",
+              "teacher": "Ha",
               "room": "",
               "group": ""
             },
@@ -21578,14 +21247,14 @@
           "time": "11:45-12:30",
           "days": [
             {
-              "subject": "e_wczesnoszk",
-              "teacher": "Mm",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "e_wczesnoszk",
+              "teacher": "Cc",
               "room": "",
               "group": ""
             },
@@ -21598,42 +21267,6 @@
             {
               "subject": "",
               "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            }
-          ]
-        },
-        {
-          "lesson_nr": "6",
-          "time": "12:50-13:35",
-          "days": [
-            {
-              "subject": "informatyka",
-              "teacher": "Ha",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "informatyka",
-              "teacher": "Ha",
               "room": "",
               "group": ""
             },
@@ -21693,8 +21326,8 @@
           "time": "8:00- 8:45",
           "days": [
             {
-              "subject": "j.angielski",
-              "teacher": "Pn",
+              "subject": "religia",
+              "teacher": "PG",
               "room": "",
               "group": ""
             },
@@ -21711,14 +21344,14 @@
               "group": ""
             },
             {
-              "subject": "e_wczesnoszk",
-              "teacher": "Mm",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
             {
-              "subject": "e_wczesnoszk",
-              "teacher": "Mm",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             }
@@ -21765,26 +21398,26 @@
           "time": "9:50-10:35",
           "days": [
             {
-              "subject": "religia",
-              "teacher": "PG",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "e_wczesnoszk",
-              "teacher": "Mm",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "e_wczesnoszk",
-              "teacher": "Mm",
-              "room": "",
-              "group": ""
-            },
-            {
               "subject": "j.angielski",
               "teacher": "Pn",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "e_wczesnoszk",
+              "teacher": "Mm",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "e_wczesnoszk",
+              "teacher": "Mm",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "e_wczesnoszk",
+              "teacher": "Mm",
               "room": "",
               "group": ""
             },
@@ -21821,6 +21454,42 @@
             {
               "subject": "e_wczesnoszk",
               "teacher": "Mm",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            }
+          ]
+        },
+        {
+          "lesson_nr": "5",
+          "time": "11:45-12:30",
+          "days": [
+            {
+              "subject": "e_wczesnoszk",
+              "teacher": "Mm",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "j.angielski",
+              "teacher": "Pn",
               "room": "",
               "group": ""
             },
@@ -21880,8 +21549,8 @@
           "time": "8:00- 8:45",
           "days": [
             {
-              "subject": "matematyka",
-              "teacher": "WY",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
@@ -21904,8 +21573,8 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "matematyka",
+              "teacher": "WY",
               "room": "",
               "group": ""
             }
@@ -22109,8 +21778,8 @@
               "group": ""
             },
             {
-              "subject": "j.polski",
-              "teacher": "Bk",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
@@ -22229,8 +21898,8 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "j.polski",
+              "teacher": "Bk",
               "room": "",
               "group": ""
             },
@@ -22560,8 +22229,8 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "j.angielski",
+              "teacher": "KE",
               "room": "",
               "group": ""
             },
@@ -22639,8 +22308,8 @@
               "group": ""
             },
             {
-              "subject": "j.angielski",
-              "teacher": "Pn",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
@@ -22675,8 +22344,8 @@
               "group": ""
             },
             {
-              "subject": "zaj. wych.",
-              "teacher": "Pn",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
@@ -22705,8 +22374,8 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "j.angielski",
+              "teacher": "Pn",
               "room": "",
               "group": ""
             },
@@ -22729,8 +22398,8 @@
           "time": "10:45-11:30",
           "days": [
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "j.angielski",
+              "teacher": "Pn",
               "room": "",
               "group": ""
             },
@@ -22819,8 +22488,8 @@
               "group": ""
             },
             {
-              "subject": "j.angielski",
-              "teacher": "KE",
+              "subject": "zaj. wych.",
+              "teacher": "Pn",
               "room": "",
               "group": ""
             },
@@ -23033,8 +22702,8 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "e_wczesnoszk",
+              "teacher": "Ma",
               "room": "",
               "group": ""
             }
@@ -23081,14 +22750,14 @@
           "time": "9:50-10:35",
           "days": [
             {
-              "subject": "e_wczesnoszk",
-              "teacher": "Su",
+              "subject": "wf",
+              "teacher": "Sa",
               "room": "",
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "e_wczesnoszk",
+              "teacher": "Mb",
               "room": "",
               "group": ""
             },
@@ -23159,8 +22828,8 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "e_wczesnoszk",
+              "teacher": "Lj",
               "room": "",
               "group": ""
             },
@@ -23172,7 +22841,7 @@
             },
             {
               "subject": "e_wczesnoszk",
-              "teacher": "Lj",
+              "teacher": "Su",
               "room": "",
               "group": ""
             },
@@ -23195,8 +22864,8 @@
               "group": ""
             },
             {
-              "subject": "e_wczesnoszk",
-              "teacher": "Mb",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
@@ -23207,8 +22876,8 @@
               "group": ""
             },
             {
-              "subject": "wf",
-              "teacher": "Sa",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
@@ -23234,114 +22903,6 @@
             {
               "subject": "",
               "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            }
-          ]
-        },
-        {
-          "lesson_nr": "1",
-          "time": "8:00- 8:45",
-          "days": [
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            }
-          ]
-        },
-        {
-          "lesson_nr": "2",
-          "time": "8:55- 9:40",
-          "days": [
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            }
-          ]
-        },
-        {
-          "lesson_nr": "3",
-          "time": "9:50-10:35",
-          "days": [
-            {
-              "subject": "wf",
-              "teacher": "Sa",
               "room": "",
               "group": ""
             },
@@ -23437,8 +22998,8 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "wf",
+              "teacher": "Sa",
               "room": "",
               "group": ""
             },
@@ -23455,8 +23016,8 @@
           "time": "8:55- 9:40",
           "days": [
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "e_wczesnoszk",
+              "teacher": "Ma",
               "room": "",
               "group": ""
             },
@@ -23491,6 +23052,12 @@
           "time": "9:50-10:35",
           "days": [
             {
+              "subject": "e_wczesnoszk",
+              "teacher": "Su",
+              "room": "",
+              "group": ""
+            },
+            {
               "subject": "",
               "teacher": "",
               "room": "",
@@ -23504,13 +23071,7 @@
             },
             {
               "subject": "e_wczesnoszk",
-              "teacher": "LM",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
+              "teacher": "Ma",
               "room": "",
               "group": ""
             },
@@ -23563,8 +23124,8 @@
           "time": "11:45-12:30",
           "days": [
             {
-              "subject": "e_wczesnoszk",
-              "teacher": "Ma",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
@@ -23576,13 +23137,13 @@
             },
             {
               "subject": "e_wczesnoszk",
-              "teacher": "Ma",
+              "teacher": "LM",
               "room": "",
               "group": ""
             },
             {
-              "subject": "e_wczesnoszk",
-              "teacher": "Su",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
@@ -24205,8 +23766,8 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "informatyka",
+              "teacher": "Ha",
               "room": "",
               "group": ""
             },
@@ -24271,8 +23832,8 @@
               "group": ""
             },
             {
-              "subject": "informatyka",
-              "teacher": "Ha",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
@@ -24392,8 +23953,8 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "j.angielski",
+              "teacher": "Pn",
               "room": "",
               "group": ""
             },
@@ -24765,8 +24326,8 @@
               "group": ""
             },
             {
-              "subject": "j.angielski",
-              "teacher": "DK",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             }
@@ -24783,8 +24344,8 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "j.angielski",
+              "teacher": "DK",
               "room": "",
               "group": ""
             },
@@ -25000,14 +24561,14 @@
           "time": "8:00- 8:45",
           "days": [
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "j.angielski",
+              "teacher": "Pn",
               "room": "",
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "j.angielski",
+              "teacher": "Pn",
               "room": "",
               "group": ""
             },
@@ -25036,8 +24597,8 @@
           "time": "8:55- 9:40",
           "days": [
             {
-              "subject": "technika",
-              "teacher": "Pl",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
@@ -25078,8 +24639,8 @@
               "group": ""
             },
             {
-              "subject": "technika",
-              "teacher": "Pl",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
@@ -25090,8 +24651,8 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "j.angielski",
+              "teacher": "Pn",
               "room": "",
               "group": ""
             },
@@ -25114,14 +24675,14 @@
               "group": ""
             },
             {
-              "subject": "technika",
-              "teacher": "Pl",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
             {
-              "subject": "technika",
-              "teacher": "Pl",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
@@ -25150,14 +24711,14 @@
               "group": ""
             },
             {
-              "subject": "technika",
-              "teacher": "Pl",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
             {
-              "subject": "technika",
-              "teacher": "Pl",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
@@ -25337,8 +24898,8 @@
               "group": ""
             },
             {
-              "subject": "j.angielski",
-              "teacher": "Pn",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
@@ -25415,8 +24976,8 @@
               "group": ""
             },
             {
-              "subject": "matematyka",
-              "teacher": "KI",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
@@ -25487,8 +25048,8 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "matematyka",
+              "teacher": "KI",
               "room": "",
               "group": ""
             },
@@ -25650,8 +25211,8 @@
               "group": ""
             },
             {
-              "subject": "j.angielski",
-              "teacher": "Pn",
+              "subject": "technika",
+              "teacher": "",
               "room": "",
               "group": ""
             }
@@ -25909,8 +25470,8 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "historia",
+              "teacher": "KA",
               "room": "",
               "group": ""
             }
@@ -25963,8 +25524,8 @@
               "group": ""
             },
             {
-              "subject": "historia",
-              "teacher": "KA",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
@@ -26475,8 +26036,8 @@
           "time": "8:00- 8:45",
           "days": [
             {
-              "subject": "e_zdrowotna",
-              "teacher": "MY",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
@@ -26721,6 +26282,42 @@
               "group": ""
             }
           ]
+        },
+        {
+          "lesson_nr": "8",
+          "time": "14:40-15:25",
+          "days": [
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "e_zdrowotna",
+              "teacher": "MY",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            }
+          ]
         }
       ]
     },
@@ -26776,8 +26373,8 @@
               "group": ""
             },
             {
-              "subject": "e_dla_bezp",
-              "teacher": "AK",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
@@ -27029,8 +26626,8 @@
           "time": "8:00- 8:45",
           "days": [
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "geografia",
+              "teacher": "BH",
               "room": "",
               "group": ""
             },
@@ -27269,8 +26866,8 @@
               "group": ""
             },
             {
-              "subject": "geografia",
-              "teacher": "BH",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             }
@@ -27673,8 +27270,8 @@
               "group": ""
             },
             {
-              "subject": "j.polski",
-              "teacher": "Da",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
@@ -27697,13 +27294,13 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "j.polski",
+              "teacher": "Da",
               "room": "",
               "group": ""
             },
             {
-              "subject": "zaj. wych.",
+              "subject": "j.polski",
               "teacher": "Da",
               "room": "",
               "group": ""
@@ -27775,7 +27372,7 @@
               "group": ""
             },
             {
-              "subject": "j.polski",
+              "subject": "zaj. wych.",
               "teacher": "Da",
               "room": "",
               "group": ""
@@ -27992,8 +27589,8 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "e_dla_bezp",
+              "teacher": "AK",
               "room": "",
               "group": ""
             },
@@ -28654,8 +28251,8 @@
               "group": ""
             },
             {
-              "subject": "zaj. wych.",
-              "teacher": "Pl",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
@@ -29082,8 +28679,8 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "wf",
+              "teacher": "AK",
               "room": "",
               "group": ""
             }
@@ -29172,8 +28769,8 @@
               "group": ""
             },
             {
-              "subject": "wf",
-              "teacher": "AK",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
@@ -29208,8 +28805,8 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "wf",
+              "teacher": "Gk",
               "room": "",
               "group": ""
             },
@@ -29431,8 +29028,8 @@
               "group": ""
             },
             {
-              "subject": "wf",
-              "teacher": "Gk",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
@@ -29793,423 +29390,143 @@
   "substitutions": {
     "substitutions": [
       {
-        "date": "01.12.2026 wtorek",
-        "lesson": "1, 08:00-08:45",
-        "teacher": "Czarnecka Celina",
-        "class": "2B",
-        "subject": "Edukacja wczesnoszkolna",
-        "room": "17",
-        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
-        "notes": ""
-      },
-      {
-        "date": "01.12.2026 wtorek",
-        "lesson": "2, 08:55-09:40",
-        "teacher": "Czarnecka Celina",
-        "class": "2B",
-        "subject": "Edukacja wczesnoszkolna",
-        "room": "17",
-        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
-        "notes": ""
-      },
-      {
-        "date": "01.12.2026 wtorek",
-        "lesson": "3, 09:50-10:35",
-        "teacher": "Czarnecka Celina",
-        "class": "2B",
-        "subject": "Edukacja wczesnoszkolna",
-        "room": "17",
-        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
-        "notes": ""
-      },
-      {
-        "date": "01.12.2026 wtorek",
-        "lesson": "4, 10:45-11:30",
-        "teacher": "Czarnecka Celina",
-        "class": "2B",
-        "subject": "Wychowanie fizyczne 1-3",
-        "room": "s3",
-        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
-        "notes": ""
-      },
-      {
-        "date": "01.12.2026 wtorek",
-        "lesson": "5, 11:45-12:30",
-        "teacher": "Czarnecka Celina",
-        "class": "2B",
-        "subject": "Edukacja informatyczna 1-3",
-        "room": "23",
-        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
-        "notes": ""
-      },
-      {
-        "date": "01.12.2026 wtorek",
-        "lesson": "1, 08:00-08:45",
-        "teacher": "Hadam Aleksandra",
-        "class": "4B",
-        "subject": "Informatyka",
-        "room": "23",
-        "substitute": "Uczniowie przychodzą później",
-        "notes": ""
-      },
-      {
-        "date": "01.12.2026 wtorek",
-        "lesson": "2, 08:55-09:40",
-        "teacher": "Hadam Aleksandra",
-        "class": "6C|G 1",
-        "subject": "Informatyka",
-        "room": "6g",
-        "substitute": "Unruh Ewa",
-        "notes": ""
-      },
-      {
-        "date": "01.12.2026 wtorek",
+        "date": "02.12.2026 środa",
         "lesson": "1, 08:00-08:45",
         "teacher": "Machnik Laura",
         "class": "1C",
         "subject": "Edukacja wczesnoszkolna",
         "room": "16",
-        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
+        "substitute": "Grzegorzyca Joanna",
         "notes": ""
       },
       {
-        "date": "01.12.2026 wtorek",
+        "date": "02.12.2026 środa",
         "lesson": "2, 08:55-09:40",
         "teacher": "Machnik Laura",
         "class": "1C",
         "subject": "Edukacja wczesnoszkolna",
         "room": "16",
-        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
+        "substitute": "Grzegorzyca Joanna",
         "notes": ""
       },
       {
-        "date": "01.12.2026 wtorek",
+        "date": "02.12.2026 środa",
         "lesson": "3, 09:50-10:35",
         "teacher": "Machnik Laura",
         "class": "1C",
-        "subject": "Edukacja wczesnoszkolna",
-        "room": "16",
-        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
-        "notes": ""
-      },
-      {
-        "date": "01.12.2026 wtorek",
-        "lesson": "4, 10:45-11:30",
-        "teacher": "Machnik Laura",
-        "class": "1C",
-        "subject": "Edukacja wczesnoszkolna",
-        "room": "16",
-        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
-        "notes": ""
-      },
-      {
-        "date": "01.12.2026 wtorek",
-        "lesson": "5, 11:45-12:30",
-        "teacher": "Machnik Laura",
-        "class": "1C",
-        "subject": "Edukacja wczesnoszkolna",
-        "room": "22",
-        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
-        "notes": ""
-      },
-      {
-        "date": "01.12.2026 wtorek",
-        "lesson": "1, 08:00-08:45",
-        "teacher": "Machnik Marzena",
-        "class": "2A",
-        "subject": "Edukacja wczesnoszkolna",
-        "room": "24",
-        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
-        "notes": ""
-      },
-      {
-        "date": "01.12.2026 wtorek",
-        "lesson": "2, 08:55-09:40",
-        "teacher": "Machnik Marzena",
-        "class": "2A",
         "subject": "Edukacja wczesnoszkolna",
         "room": "s3",
-        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
+        "substitute": "Michalik Aleksandra",
         "notes": ""
       },
       {
-        "date": "01.12.2026 wtorek",
-        "lesson": "3, 09:50-10:35",
-        "teacher": "Machnik Marzena",
-        "class": "2A",
-        "subject": "Edukacja wczesnoszkolna",
-        "room": "24",
-        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
-        "notes": ""
-      },
-      {
-        "date": "01.12.2026 wtorek",
+        "date": "02.12.2026 środa",
         "lesson": "4, 10:45-11:30",
-        "teacher": "Machnik Marzena",
-        "class": "2A",
+        "teacher": "Machnik Laura",
+        "class": "1C",
         "subject": "Edukacja wczesnoszkolna",
-        "room": "24",
-        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
+        "room": "16",
+        "substitute": "Czarnecka Celina",
         "notes": ""
       },
       {
-        "date": "01.12.2026 wtorek",
-        "lesson": "2, 08:55-09:40",
-        "teacher": "Papiernik Joanna",
-        "class": "2C",
-        "subject": "Wychowanie fizyczne 1-3",
-        "room": "s1",
-        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
-        "notes": ""
-      },
-      {
-        "date": "01.12.2026 wtorek",
-        "lesson": "3, 09:50-10:35",
-        "teacher": "Papiernik Joanna",
-        "class": "2C",
-        "subject": "Edukacja polonistyczna",
-        "room": "18",
-        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
-        "notes": ""
-      },
-      {
-        "date": "01.12.2026 wtorek",
-        "lesson": "4, 10:45-11:30",
-        "teacher": "Papiernik Joanna",
-        "class": "2C",
-        "subject": "Edukacja polonistyczna",
-        "room": "18",
-        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
-        "notes": ""
-      },
-      {
-        "date": "01.12.2026 wtorek",
+        "date": "02.12.2026 środa",
         "lesson": "5, 11:45-12:30",
-        "teacher": "Papiernik Joanna",
-        "class": "2C",
-        "subject": "Edukacja matematyczna 1-3",
-        "room": "18",
-        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
+        "teacher": "Machnik Laura",
+        "class": "1C",
+        "subject": "Edukacja wczesnoszkolna",
+        "room": "16",
+        "substitute": "Uczniowie zwolnieni do domu",
         "notes": ""
       },
       {
-        "date": "01.12.2026 wtorek",
-        "lesson": "3, 09:50-10:35",
+        "date": "02.12.2026 środa",
+        "lesson": "4, 10:45-11:30",
         "teacher": "Plaza-Kiersztyn Alina",
-        "class": "5C",
+        "class": "6C",
         "subject": "Technika",
         "room": "12g",
-        "substitute": "Pietrek Beata",
+        "substitute": "Piasecki Marcin",
         "notes": ""
       },
       {
-        "date": "01.12.2026 wtorek",
-        "lesson": "4, 10:45-11:30",
-        "teacher": "Plaza-Kiersztyn Alina",
-        "class": "6A",
-        "subject": "Technika",
-        "room": "12g",
-        "substitute": "Bartoszek Mirella",
-        "notes": ""
-      },
-      {
-        "date": "01.12.2026 wtorek",
+        "date": "02.12.2026 środa",
         "lesson": "5, 11:45-12:30",
         "teacher": "Plaza-Kiersztyn Alina",
-        "class": "5B",
+        "class": "6B",
         "subject": "Technika",
-        "room": "17g",
-        "substitute": "Bartoszek Mirella",
+        "room": "12g",
+        "substitute": "Widawska Katarzyna",
         "notes": ""
       },
       {
-        "date": "01.12.2026 wtorek",
-        "lesson": "6, 12:50-13:35",
-        "teacher": "Plaza-Kiersztyn Alina",
-        "class": "4B",
-        "subject": "Przyroda",
-        "room": "ZT",
-        "substitute": "Szyk Urszula",
-        "notes": ""
-      },
-      {
-        "date": "01.12.2026 wtorek",
+        "date": "02.12.2026 środa",
         "lesson": "1, 08:00-08:45",
         "teacher": "Wyrobek Izabela",
-        "class": "7C",
+        "class": "4C",
         "subject": "Matematyka",
-        "room": "28g",
+        "room": "25",
         "substitute": "Uczniowie przychodzą później",
         "notes": ""
       },
       {
-        "date": "01.12.2026 wtorek",
+        "date": "02.12.2026 środa",
         "lesson": "2, 08:55-09:40",
         "teacher": "Wyrobek Izabela",
-        "class": "5C",
+        "class": "4C|5os.",
+        "subject": "Matematyka",
+        "room": "25",
+        "substitute": "Bociek Katarzyna",
+        "notes": ""
+      },
+      {
+        "date": "02.12.2026 środa",
+        "lesson": "3, 09:50-10:35",
+        "teacher": "Wyrobek Izabela",
+        "class": "5B",
         "subject": "Matematyka",
         "room": "28g",
         "substitute": "Grochla Krzysztof",
         "notes": ""
       },
       {
-        "date": "01.12.2026 wtorek",
-        "lesson": "3, 09:50-10:35",
+        "date": "02.12.2026 środa",
+        "lesson": "4, 10:45-11:30",
+        "teacher": "Wyrobek Izabela",
+        "class": "5C",
+        "subject": "Matematyka",
+        "room": "28g",
+        "substitute": "Kempny-Lenartowicz Małgorzata",
+        "notes": ""
+      },
+      {
+        "date": "02.12.2026 środa",
+        "lesson": "5, 11:45-12:30",
         "teacher": "Wyrobek Izabela",
         "class": "6C",
         "subject": "Matematyka",
         "room": "28g",
-        "substitute": "Skudrzyk Agnieszka",
-        "notes": "Zamiast 1 lekcji"
-      },
-      {
-        "date": "01.12.2026 wtorek",
-        "lesson": "4, 10:45-11:30",
-        "teacher": "Wyrobek Izabela",
-        "class": "7A|5os.",
-        "subject": "Matematyka",
-        "room": "28g",
-        "substitute": "Bociek Katarzyna",
+        "substitute": "Hadam Aleksandra",
         "notes": ""
       },
       {
-        "date": "01.12.2026 wtorek",
-        "lesson": "4, 10:45-11:30",
+        "date": "02.12.2026 środa",
+        "lesson": "6, 12:50-13:35",
         "teacher": "Wyrobek Izabela",
-        "class": "7C|5os.",
+        "class": "7C",
         "subject": "Matematyka",
         "room": "28g",
         "substitute": "Buchta Barbara",
         "notes": ""
       },
       {
-        "date": "01.12.2026 wtorek",
-        "lesson": "5, 11:45-12:30",
-        "teacher": "Wyrobek Izabela",
-        "class": "4C",
-        "subject": "Matematyka",
-        "room": "25",
-        "substitute": "Unruh Ewa",
-        "notes": ""
-      },
-      {
-        "date": "01.12.2026 wtorek",
+        "date": "02.12.2026 środa",
         "lesson": "07:45-14:00",
         "teacher": "Jastrzębska Katarzyna",
-        "class": "Dziennik Biblioteki - A",
+        "class": "Dziennik Biblioteki",
         "subject": "biblioteka",
         "room": "",
-        "substitute": "B",
-        "notes": ""
-      },
-      {
-        "date": "01.12.2026 wtorek",
-        "lesson": "11:30-12:30",
-        "teacher": "Machnik Marzena",
-        "class": "Dziennik rewalidacji - 1b",
-        "subject": "Zajęcia rewalidacyjne",
-        "room": "24",
-        "substitute": "Uczniowie zwolnieni do domu",
-        "notes": ""
-      },
-      {
-        "date": "01.12.2026 wtorek",
-        "lesson": "12:30-13:30",
-        "teacher": "Machnik Marzena",
-        "class": "Dziennik rewalidacji 2b",
-        "subject": "zajęcia rewalidacyjne",
-        "room": "24",
-        "substitute": "Uczniowie zwolnieni do domu",
-        "notes": ""
-      },
-      {
-        "date": "01.12.2026 wtorek",
-        "lesson": "13:30-14:30",
-        "teacher": "Machnik Marzena",
-        "class": "Dziennik rewalidacji - 2b-",
-        "subject": "zajęcia rewalidacyjne",
-        "room": "24",
-        "substitute": "Uczniowie zwolnieni do domu",
-        "notes": ""
-      },
-      {
-        "date": "01.12.2026 wtorek",
-        "lesson": "14:35-15:35",
-        "teacher": "Machnik Marzena",
-        "class": "Dziennik rewalidacji - 6a",
-        "subject": "zajęcia rewalidacyjne",
-        "room": "12g",
-        "substitute": "Uczniowie zwolnieni do domu",
-        "notes": ""
-      },
-      {
-        "date": "01.12.2026 wtorek",
-        "lesson": "12:50-13:35",
-        "teacher": "Papiernik Joanna",
-        "class": "ZRK-2c-",
-        "subject": "Zajęcia wyrównawcze.",
-        "room": "18",
-        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
-        "notes": ""
-      },
-      {
-        "date": "01.12.2026 wtorek",
-        "lesson": "07:10-07:55",
-        "teacher": "Surma Wiktoria",
-        "class": "Dziennilk 5 zajęć usprawniających kompetencje emocjonalno- społeczne",
-        "subject": "Zajęcia usprawniające kompetencje emocjonalno- społeczne.",
-        "room": "",
-        "substitute": "Uczniowie przychodzą później",
-        "notes": ""
-      },
-      {
-        "date": "01.12.2026 wtorek",
-        "lesson": "07:10-12:35",
-        "teacher": "Surma Wiktoria",
-        "class": "Dziennik Psychologa",
-        "subject": "Psycholog B",
-        "room": "",
-        "substitute": "",
-        "notes": ""
-      },
-      {
-        "date": "01.12.2026 wtorek",
-        "lesson": "12:50-13:35",
-        "teacher": "Surma Wiktoria",
-        "class": "Dziennilk 4 zajęć usprawniających kompetencje emocjonalno- społeczne",
-        "subject": "Zajęcia usprawniające kompetencje emocjonalno- społeczne.",
-        "room": "",
-        "substitute": "Uczniowie zwolnieni do domu",
-        "notes": ""
-      },
-      {
-        "date": "01.12.2026 wtorek",
-        "lesson": "12:50-14:15",
-        "teacher": "Surma Wiktoria",
-        "class": "Dziennik Psychologa",
-        "subject": "Psycholog A",
-        "room": "",
-        "substitute": "",
-        "notes": ""
-      },
-      {
-        "date": "01.12.2026 wtorek",
-        "lesson": "13:35-14:20",
-        "teacher": "Surma Wiktoria",
-        "class": "Dziennilk 3 zajęć usprawniających kompetencje emocjonalno- społeczne",
-        "subject": "Zajęcia usprawniające kompetencje emocjonalno- społeczne.",
-        "room": "",
-        "substitute": "Uczniowie zwolnieni do domu",
-        "notes": ""
-      },
-      {
-        "date": "01.12.2026 wtorek",
-        "lesson": "07:10-08:10",
-        "teacher": "Wyrobek Izabela",
-        "class": "Dziennik rewalidacji - 8b",
-        "subject": "Zajęcia Rewalidacyjne",
-        "room": "28g",
-        "substitute": "Uczniowie przychodzą później",
+        "substitute": "----------",
         "notes": ""
       }
     ]
