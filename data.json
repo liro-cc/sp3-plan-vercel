@@ -1,6 +1,6 @@
 {
   "source": "https://sp3.czerwionka-leszczyny.pl/szkola/plan_lekcji/lista.html",
-  "updated_at": "2026-12-02T00:40:15.283020+00:00",
+  "updated_at": "2026-12-03T05:51:10.941680+00:00",
   "classes": [
     {
       "name": "8a",
@@ -3901,9 +3901,9 @@
               "group": ""
             },
             {
-              "subject": "wf",
-              "teacher": "Sa",
-              "room": "s3",
+              "subject": "",
+              "teacher": "",
+              "room": "",
               "group": ""
             },
             {
@@ -3943,9 +3943,9 @@
               "group": ""
             },
             {
-              "subject": "wf",
-              "teacher": "Sa",
-              "room": "s1",
+              "subject": "j.angielski",
+              "teacher": "Pn",
+              "room": "28",
               "group": ""
             }
           ]
@@ -3979,9 +3979,9 @@
               "group": ""
             },
             {
-              "subject": "j.angielski",
-              "teacher": "Pn",
-              "room": "28",
+              "subject": "wf",
+              "teacher": "Sa",
+              "room": "s1",
               "group": ""
             }
           ]
@@ -4063,9 +4063,9 @@
           "time": "12:50-13:35",
           "days": [
             {
-              "subject": "",
-              "teacher": "",
-              "room": "",
+              "subject": "zaj. wych.",
+              "teacher": "Pn",
+              "room": "28",
               "group": ""
             },
             {
@@ -4081,9 +4081,9 @@
               "group": ""
             },
             {
-              "subject": "zaj. wych.",
-              "teacher": "Pn",
-              "room": "28",
+              "subject": "wf",
+              "teacher": "Sa",
+              "room": "s1",
               "group": ""
             },
             {
@@ -12283,9 +12283,9 @@
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "j.angielski",
               "teacher": "",
-              "room": "",
+              "room": "28",
               "group": ""
             }
           ]
@@ -12319,9 +12319,9 @@
               "group": ""
             },
             {
-              "subject": "j.angielski",
+              "subject": "",
               "teacher": "",
-              "room": "28",
+              "room": "",
               "group": ""
             }
           ]
@@ -12403,27 +12403,27 @@
           "time": "12:50-13:35",
           "days": [
             {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
-              "subject": "",
-              "teacher": "",
-              "room": "",
-              "group": ""
-            },
-            {
               "subject": "zaj. wych.",
               "teacher": "",
               "room": "28",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
+              "group": ""
+            },
+            {
+              "subject": "",
+              "teacher": "",
+              "room": "",
               "group": ""
             },
             {
@@ -17335,9 +17335,9 @@
               "group": ""
             },
             {
-              "subject": "wf",
+              "subject": "",
               "teacher": "",
-              "room": "s3",
+              "room": "",
               "group": ""
             },
             {
@@ -17377,9 +17377,9 @@
               "group": ""
             },
             {
-              "subject": "wf",
+              "subject": "",
               "teacher": "",
-              "room": "s1",
+              "room": "",
               "group": ""
             }
           ]
@@ -17413,9 +17413,9 @@
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "wf",
               "teacher": "",
-              "room": "",
+              "room": "s1",
               "group": ""
             }
           ]
@@ -17515,9 +17515,9 @@
               "group": ""
             },
             {
-              "subject": "",
+              "subject": "wf",
               "teacher": "",
-              "room": "",
+              "room": "s1",
               "group": ""
             },
             {
@@ -22350,8 +22350,8 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "j.angielski",
+              "teacher": "Pn",
               "room": "",
               "group": ""
             }
@@ -22386,8 +22386,8 @@
               "group": ""
             },
             {
-              "subject": "j.angielski",
-              "teacher": "Pn",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             }
@@ -22470,8 +22470,8 @@
           "time": "12:50-13:35",
           "days": [
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "zaj. wych.",
+              "teacher": "Pn",
               "room": "",
               "group": ""
             },
@@ -22488,8 +22488,8 @@
               "group": ""
             },
             {
-              "subject": "zaj. wych.",
-              "teacher": "Pn",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
@@ -22738,8 +22738,8 @@
               "group": ""
             },
             {
-              "subject": "wf",
-              "teacher": "Sa",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             }
@@ -22774,8 +22774,8 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "wf",
+              "teacher": "Sa",
               "room": "",
               "group": ""
             }
@@ -22876,8 +22876,8 @@
               "group": ""
             },
             {
-              "subject": "",
-              "teacher": "",
+              "subject": "wf",
+              "teacher": "Sa",
               "room": "",
               "group": ""
             },
@@ -22998,8 +22998,8 @@
               "group": ""
             },
             {
-              "subject": "wf",
-              "teacher": "Sa",
+              "subject": "",
+              "teacher": "",
               "room": "",
               "group": ""
             },
@@ -29390,143 +29390,453 @@
   "substitutions": {
     "substitutions": [
       {
-        "date": "02.12.2026 środa",
+        "date": "03.12.2026 czwartek",
         "lesson": "1, 08:00-08:45",
-        "teacher": "Machnik Laura",
-        "class": "1C",
-        "subject": "Edukacja wczesnoszkolna",
-        "room": "16",
-        "substitute": "Grzegorzyca Joanna",
+        "teacher": "Grzegorzyca Joanna",
+        "class": "3D",
+        "subject": "Edukacja matematyczna 1-3",
+        "room": "6",
+        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
         "notes": ""
       },
       {
-        "date": "02.12.2026 środa",
+        "date": "03.12.2026 czwartek",
         "lesson": "2, 08:55-09:40",
-        "teacher": "Machnik Laura",
-        "class": "1C",
-        "subject": "Edukacja wczesnoszkolna",
-        "room": "16",
-        "substitute": "Grzegorzyca Joanna",
+        "teacher": "Grzegorzyca Joanna",
+        "class": "3D",
+        "subject": "Edukacja plastyczna",
+        "room": "6",
+        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
         "notes": ""
       },
       {
-        "date": "02.12.2026 środa",
+        "date": "03.12.2026 czwartek",
         "lesson": "3, 09:50-10:35",
-        "teacher": "Machnik Laura",
-        "class": "1C",
-        "subject": "Edukacja wczesnoszkolna",
-        "room": "s3",
-        "substitute": "Michalik Aleksandra",
+        "teacher": "Grzegorzyca Joanna",
+        "class": "3D",
+        "subject": "Wychowanie fizyczne 1-3",
+        "room": "s1",
+        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
         "notes": ""
       },
       {
-        "date": "02.12.2026 środa",
+        "date": "03.12.2026 czwartek",
         "lesson": "4, 10:45-11:30",
-        "teacher": "Machnik Laura",
-        "class": "1C",
-        "subject": "Edukacja wczesnoszkolna",
-        "room": "16",
-        "substitute": "Czarnecka Celina",
+        "teacher": "Grzegorzyca Joanna",
+        "class": "3D",
+        "subject": "Edukacja polonistyczna",
+        "room": "6",
+        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
         "notes": ""
       },
       {
-        "date": "02.12.2026 środa",
-        "lesson": "5, 11:45-12:30",
-        "teacher": "Machnik Laura",
-        "class": "1C",
-        "subject": "Edukacja wczesnoszkolna",
-        "room": "16",
-        "substitute": "Uczniowie zwolnieni do domu",
-        "notes": ""
-      },
-      {
-        "date": "02.12.2026 środa",
-        "lesson": "4, 10:45-11:30",
-        "teacher": "Plaza-Kiersztyn Alina",
-        "class": "6C",
-        "subject": "Technika",
-        "room": "12g",
-        "substitute": "Piasecki Marcin",
-        "notes": ""
-      },
-      {
-        "date": "02.12.2026 środa",
-        "lesson": "5, 11:45-12:30",
-        "teacher": "Plaza-Kiersztyn Alina",
-        "class": "6B",
-        "subject": "Technika",
-        "room": "12g",
-        "substitute": "Widawska Katarzyna",
-        "notes": ""
-      },
-      {
-        "date": "02.12.2026 środa",
+        "date": "03.12.2026 czwartek",
         "lesson": "1, 08:00-08:45",
-        "teacher": "Wyrobek Izabela",
-        "class": "4C",
-        "subject": "Matematyka",
-        "room": "25",
+        "teacher": "Kurpanik Aleksandra",
+        "class": "4A",
+        "subject": "Wychowanie fizyczne",
+        "room": "s1",
         "substitute": "Uczniowie przychodzą później",
         "notes": ""
       },
       {
-        "date": "02.12.2026 środa",
+        "date": "03.12.2026 czwartek",
         "lesson": "2, 08:55-09:40",
+        "teacher": "Kurpanik Aleksandra",
+        "class": "4C",
+        "subject": "Wychowanie fizyczne",
+        "room": "s1",
+        "substitute": "Kurdybanowska-Lach Karolina",
+        "notes": ""
+      },
+      {
+        "date": "03.12.2026 czwartek",
+        "lesson": "1, 08:00-08:45",
+        "teacher": "Ludwiczak Joanna",
+        "class": "3A",
+        "subject": "Edukacja wczesnoszkolna",
+        "room": "15",
+        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
+        "notes": ""
+      },
+      {
+        "date": "03.12.2026 czwartek",
+        "lesson": "2, 08:55-09:40",
+        "teacher": "Ludwiczak Joanna",
+        "class": "3A",
+        "subject": "Edukacja wczesnoszkolna",
+        "room": "15",
+        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
+        "notes": ""
+      },
+      {
+        "date": "03.12.2026 czwartek",
+        "lesson": "3, 09:50-10:35",
+        "teacher": "Ludwiczak Joanna",
+        "class": "3A",
+        "subject": "Edukacja wczesnoszkolna",
+        "room": "15",
+        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
+        "notes": ""
+      },
+      {
+        "date": "03.12.2026 czwartek",
+        "lesson": "5, 11:45-12:30",
+        "teacher": "Ludwiczak Joanna",
+        "class": "3A",
+        "subject": "Edukacja wczesnoszkolna",
+        "room": "s1",
+        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
+        "notes": ""
+      },
+      {
+        "date": "03.12.2026 czwartek",
+        "lesson": "1, 08:00-08:45",
+        "teacher": "Machnik Laura",
+        "class": "1C",
+        "subject": "Edukacja wczesnoszkolna",
+        "room": "16",
+        "substitute": "Jastrzębska Katarzyna",
+        "notes": ""
+      },
+      {
+        "date": "03.12.2026 czwartek",
+        "lesson": "2, 08:55-09:40",
+        "teacher": "Machnik Laura",
+        "class": "1C",
+        "subject": "Edukacja wczesnoszkolna",
+        "room": "16",
+        "substitute": "Jastrzębska Katarzyna",
+        "notes": ""
+      },
+      {
+        "date": "03.12.2026 czwartek",
+        "lesson": "3, 09:50-10:35",
+        "teacher": "Machnik Laura",
+        "class": "1C",
+        "subject": "Edukacja wczesnoszkolna",
+        "room": "16",
+        "substitute": "Kurdybanowska-Lach Karolina",
+        "notes": ""
+      },
+      {
+        "date": "03.12.2026 czwartek",
+        "lesson": "4, 10:45-11:30",
+        "teacher": "Machnik Laura",
+        "class": "1C",
+        "subject": "Edukacja wczesnoszkolna",
+        "room": "s3",
+        "substitute": "Unruh Ewa",
+        "notes": ""
+      },
+      {
+        "date": "03.12.2026 czwartek",
+        "lesson": "1, 08:00-08:45",
+        "teacher": "Michalik Aleksandra",
+        "class": "3B",
+        "subject": "Edukacja polonistyczna",
+        "room": "9",
+        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
+        "notes": ""
+      },
+      {
+        "date": "03.12.2026 czwartek",
+        "lesson": "2, 08:55-09:40",
+        "teacher": "Michalik Aleksandra",
+        "class": "3B",
+        "subject": "Edukacja polonistyczna",
+        "room": "9",
+        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
+        "notes": ""
+      },
+      {
+        "date": "03.12.2026 czwartek",
+        "lesson": "3, 09:50-10:35",
+        "teacher": "Michalik Aleksandra",
+        "class": "3B",
+        "subject": "Edukacja wczesnoszkolna",
+        "room": "9",
+        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
+        "notes": ""
+      },
+      {
+        "date": "03.12.2026 czwartek",
+        "lesson": "4, 10:45-11:30",
+        "teacher": "Michalik Aleksandra",
+        "class": "3B",
+        "subject": "Edukacja matematyczna 1-3",
+        "room": "9",
+        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
+        "notes": ""
+      },
+      {
+        "date": "03.12.2026 czwartek",
+        "lesson": "2, 08:55-09:40",
+        "teacher": "Plaza-Kiersztyn Alina",
+        "class": "4B",
+        "subject": "Przyroda",
+        "room": "ZT",
+        "substitute": "Babczyńska Aleksandra",
+        "notes": ""
+      },
+      {
+        "date": "03.12.2026 czwartek",
+        "lesson": "3, 09:50-10:35",
+        "teacher": "Plaza-Kiersztyn Alina",
+        "class": "4B",
+        "subject": "Przyroda",
+        "room": "ZT",
+        "substitute": "Babczyńska Aleksandra",
+        "notes": ""
+      },
+      {
+        "date": "03.12.2026 czwartek",
+        "lesson": "5, 11:45-12:30",
+        "teacher": "Plaza-Kiersztyn Alina",
+        "class": "4A",
+        "subject": "Przyroda",
+        "room": "ZT",
+        "substitute": "Czarnecka Celina",
+        "notes": ""
+      },
+      {
+        "date": "03.12.2026 czwartek",
+        "lesson": "1, 08:00-08:45",
+        "teacher": "Szyk Urszula",
+        "class": "3C",
+        "subject": "Edukacja matematyczna 1-3",
+        "room": "5",
+        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
+        "notes": ""
+      },
+      {
+        "date": "03.12.2026 czwartek",
+        "lesson": "2, 08:55-09:40",
+        "teacher": "Szyk Urszula",
+        "class": "3C",
+        "subject": "Edukacja polonistyczna",
+        "room": "5",
+        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
+        "notes": ""
+      },
+      {
+        "date": "03.12.2026 czwartek",
+        "lesson": "4, 10:45-11:30",
+        "teacher": "Szyk Urszula",
+        "class": "3C",
+        "subject": "Edukacja muzyczna",
+        "room": "5",
+        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
+        "notes": ""
+      },
+      {
+        "date": "03.12.2026 czwartek",
+        "lesson": "5, 11:45-12:30",
+        "teacher": "Szyk Urszula",
+        "class": "3C",
+        "subject": "Wychowanie fizyczne 1-3",
+        "room": "s3",
+        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
+        "notes": ""
+      },
+      {
+        "date": "03.12.2026 czwartek",
+        "lesson": "0, 07:10-07:55",
         "teacher": "Wyrobek Izabela",
-        "class": "4C|5os.",
+        "class": "5B|5os.",
+        "subject": "Matematyka",
+        "room": "",
+        "substitute": "Uczniowie przychodzą później",
+        "notes": ""
+      },
+      {
+        "date": "03.12.2026 czwartek",
+        "lesson": "0, 07:10-07:55",
+        "teacher": "Wyrobek Izabela",
+        "class": "5A|5os.",
+        "subject": "Matematyka",
+        "room": "28g",
+        "substitute": "Uczniowie przychodzą później",
+        "notes": ""
+      },
+      {
+        "date": "03.12.2026 czwartek",
+        "lesson": "1, 08:00-08:45",
+        "teacher": "Wyrobek Izabela",
+        "class": "4C",
         "subject": "Matematyka",
         "room": "25",
         "substitute": "Bociek Katarzyna",
         "notes": ""
       },
       {
-        "date": "02.12.2026 środa",
+        "date": "03.12.2026 czwartek",
         "lesson": "3, 09:50-10:35",
         "teacher": "Wyrobek Izabela",
-        "class": "5B",
+        "class": "4C",
+        "subject": "Zajęcia z wychowawcą",
+        "room": "25",
+        "substitute": "Unruh Ewa",
+        "notes": "zamiast ostatniej lekcji"
+      },
+      {
+        "date": "03.12.2026 czwartek",
+        "lesson": "4, 10:45-11:30",
+        "teacher": "Wyrobek Izabela",
+        "class": "5C|IND*OJ",
         "subject": "Matematyka",
-        "room": "28g",
-        "substitute": "Grochla Krzysztof",
+        "room": "",
+        "substitute": "Wojtyńska Edyta",
         "notes": ""
       },
       {
-        "date": "02.12.2026 środa",
-        "lesson": "4, 10:45-11:30",
+        "date": "03.12.2026 czwartek",
+        "lesson": "5, 11:45-12:30",
+        "teacher": "Wyrobek Izabela",
+        "class": "5B",
+        "subject": "Matematyka",
+        "room": "13g",
+        "substitute": "Stephan Marlena",
+        "notes": ""
+      },
+      {
+        "date": "03.12.2026 czwartek",
+        "lesson": "6, 12:50-13:35",
         "teacher": "Wyrobek Izabela",
         "class": "5C",
         "subject": "Matematyka",
+        "room": "13g",
+        "substitute": "Uczniowie zwolnieni do domu",
+        "notes": ""
+      },
+      {
+        "date": "03.12.2026 czwartek",
+        "lesson": "1, 08:00-08:45",
+        "teacher": "Niźnikiewicz Barbara",
+        "class": "7A",
+        "subject": "Fizyka",
+        "room": "28g",
+        "substitute": "Uczniowie przychodzą później",
+        "notes": ""
+      },
+      {
+        "date": "03.12.2026 czwartek",
+        "lesson": "2, 08:55-09:40",
+        "teacher": "Niźnikiewicz Barbara",
+        "class": "8C",
+        "subject": "Fizyka",
         "room": "28g",
         "substitute": "Kempny-Lenartowicz Małgorzata",
         "notes": ""
       },
       {
-        "date": "02.12.2026 środa",
-        "lesson": "5, 11:45-12:30",
-        "teacher": "Wyrobek Izabela",
-        "class": "6C",
-        "subject": "Matematyka",
+        "date": "03.12.2026 czwartek",
+        "lesson": "3, 09:50-10:35",
+        "teacher": "Niźnikiewicz Barbara",
+        "class": "8A",
+        "subject": "Fizyka",
         "room": "28g",
-        "substitute": "Hadam Aleksandra",
+        "substitute": "Piasecki Marcin",
         "notes": ""
       },
       {
-        "date": "02.12.2026 środa",
-        "lesson": "6, 12:50-13:35",
-        "teacher": "Wyrobek Izabela",
+        "date": "03.12.2026 czwartek",
+        "lesson": "4, 10:45-11:30",
+        "teacher": "Niźnikiewicz Barbara",
         "class": "7C",
-        "subject": "Matematyka",
+        "subject": "Fizyka",
         "room": "28g",
         "substitute": "Buchta Barbara",
         "notes": ""
       },
       {
-        "date": "02.12.2026 środa",
-        "lesson": "07:45-14:00",
-        "teacher": "Jastrzębska Katarzyna",
-        "class": "Dziennik Biblioteki",
-        "subject": "biblioteka",
+        "date": "03.12.2026 czwartek",
+        "lesson": "5, 11:45-12:30",
+        "teacher": "Niźnikiewicz Barbara",
+        "class": "7B",
+        "subject": "Fizyka",
+        "room": "28g",
+        "substitute": "Pietrek Beata",
+        "notes": ""
+      },
+      {
+        "date": "03.12.2026 czwartek",
+        "lesson": "7, 13:45-14:30",
+        "teacher": "Niźnikiewicz Barbara",
+        "class": "8B",
+        "subject": "Fizyka",
+        "room": "28g",
+        "substitute": "Uczniowie zwolnieni do domu",
+        "notes": ""
+      },
+      {
+        "date": "Zastępstwa dzienniki zajęć innych 03.12.2026 czwartek",
+        "lesson": "11:45-12:45",
+        "teacher": "Grzegorzyca Joanna",
+        "class": "ZRK-3d- Gj",
+        "subject": "zajęcia wyrównawcze",
+        "room": "6",
+        "substitute": "Bez konsekwencji (nieobecny oddział nauczyciela)",
+        "notes": ""
+      },
+      {
+        "date": "Zastępstwa dzienniki zajęć innych 03.12.2026 czwartek",
+        "lesson": "07:10-07:55",
+        "teacher": "Ludwiczak Joanna",
+        "class": "4 zkk-Dziennik zajęć korekcyjno kompensacyjnych",
+        "subject": "4ZKK",
         "room": "",
-        "substitute": "----------",
+        "substitute": "Uczniowie przychodzą później",
+        "notes": ""
+      },
+      {
+        "date": "Zastępstwa dzienniki zajęć innych 03.12.2026 czwartek",
+        "lesson": "11:45-12:30",
+        "teacher": "Machnik Laura",
+        "class": "ZRK-1c -LM",
+        "subject": "Zajęcia rozwijające kreatywność",
+        "room": "16",
+        "substitute": "Uczniowie zwolnieni do domu",
+        "notes": ""
+      },
+      {
+        "date": "Zastępstwa dzienniki zajęć innych 03.12.2026 czwartek",
+        "lesson": "08:00-14:15",
+        "teacher": "Surma Wiktoria",
+        "class": "Dziennik Psychologa",
+        "subject": "Psycholog A",
+        "room": "",
+        "substitute": "",
+        "notes": ""
+      },
+      {
+        "date": "Zastępstwa dzienniki zajęć innych 03.12.2026 czwartek",
+        "lesson": "10:45-11:30",
+        "teacher": "Surma Wiktoria",
+        "class": "Dziennilk 8 zajęć usprawniających kompetencje emocjonalno- społeczne",
+        "subject": "Zajęcia usprawniające kompetencje emocjonalno- społeczne.",
+        "room": "",
+        "substitute": "Uczniowie zwolnieni do domu",
+        "notes": ""
+      },
+      {
+        "date": "Zastępstwa dzienniki zajęć innych 03.12.2026 czwartek",
+        "lesson": "11:45-12:30",
+        "teacher": "Surma Wiktoria",
+        "class": "Dziennilk 2 zajęć usprawniających kompetencje emocjonalno- społeczne",
+        "subject": "Zajęcia usprawniające kompetencje emocjonalno- społeczne.",
+        "room": "",
+        "substitute": "Uczniowie zwolnieni do domu",
+        "notes": ""
+      },
+      {
+        "date": "Zastępstwa dzienniki zajęć innych 03.12.2026 czwartek",
+        "lesson": "12:50-13:35",
+        "teacher": "Surma Wiktoria",
+        "class": "Dziennilk 1 zajęć usprawniających kompetencje emocjonalno- społeczne",
+        "subject": "Zajęcia usprawniające kompetencje emocjonalno- społeczne.",
+        "room": "",
+        "substitute": "Uczniowie zwolnieni do domu",
         "notes": ""
       }
     ]
